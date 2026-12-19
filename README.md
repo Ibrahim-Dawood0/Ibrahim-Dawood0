@@ -57,7 +57,7 @@
 - **Complete Offline Worship Sanctuary:** 114-Surah Uthmani Mushaf in Amiri calligraphy, sequential `DailyWirdCubit`, synchronized Azkar, and **16,674 Hadiths indexed offline via SQLite Drift + FTS5**.
 - **Bilingual Web & Release Portal:** Paired with a **Next.js 16 + Supabase** portal featuring device-matched CPU ABI APK routing, `SHA-256` checksum verification, SEO/GEO (`llms.txt`), and a maintainer dashboard.
 
-**Links:** [Live Website (`noorak.vercel.app`) ↗](https://noorak.vercel.app) &nbsp;·&nbsp; [Flutter App](https://github.com/Ibrahim-Nasser0/islamic_app) &nbsp;·&nbsp; [Web Portal](https://github.com/Ibrahim-Nasser0/islamic_app_landing) &nbsp;·&nbsp; [Open APIs](https://github.com/Ibrahim-Nasser0/Islamic-APIs)
+**Links:** [Live Website (`noorak.vercel.app`) ↗](https://noorak.vercel.app) &nbsp;·&nbsp; [Flutter App](https://github.com/Ibrahim-Dawood0/islamic_app) &nbsp;·&nbsp; [Web Portal](https://github.com/Ibrahim-Dawood0/islamic_app_landing) &nbsp;·&nbsp; [Open APIs](https://github.com/Ibrahim-Dawood0/Islamic-APIs)
 
 ---
 
@@ -65,8 +65,8 @@
 
 | Project | Platforms | Architecture & Links |
 | :--- | :--- | :--- |
-| **Donation Management Ecosystem** | `Android` · `Windows` · `Backend` | [Mobile](https://github.com/Ibrahim-Nasser0/donation_management_system_mobile) · [Desktop](https://github.com/Ibrahim-Nasser0/donation_management_system) · [C# API](https://github.com/Ibrahim-Nasser0/Donatation-Management-backend) — Clean Architecture, `BLoC/Cubit`, `Dio`, and donor impact scoring. |
-| **Student Information System** | `Windows Desktop` | [Repository](https://github.com/Ibrahim-Nasser0/student_info_system) — `MVVM + Cubit` desktop dashboard managing 500+ student records, analytics, CRUD, and export. |
+| **Donation Management Ecosystem** | `Android` · `Windows` · `Backend` | [Mobile](https://github.com/Ibrahim-Dawood0/donation_management_system_mobile) · [Desktop](https://github.com/Ibrahim-Dawood0/donation_management_system) · [C# API](https://github.com/Ibrahim-Dawood0/Donatation-Management-backend) — Clean Architecture, `BLoC/Cubit`, `Dio`, and donor impact scoring. |
+| **Student Information System** | `Windows Desktop` | [Repository](https://github.com/Ibrahim-Dawood0/student_info_system) — `MVVM + Cubit` desktop dashboard managing 500+ student records, analytics, CRUD, and export. |
 
 ---
 
@@ -84,17 +84,17 @@
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=Ibrahim-Nasser0&show_icons=true&hide_border=true&bg_color=15171E&title_color=E58A2B&icon_color=F5A642&text_color=F3F4F6" height="175" alt="GitHub Stats" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ibrahim-Nasser0&layout=compact&langs_count=8&hide_border=true&bg_color=15171E&title_color=E58A2B&text_color=F3F4F6" height="175" alt="Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api?username=Ibrahim-Dawood0&show_icons=true&hide_border=true&bg_color=15171E&title_color=E58A2B&icon_color=F5A642&text_color=F3F4F6" height="175" alt="GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ibrahim-Dawood0&layout=compact&langs_count=8&hide_border=true&bg_color=15171E&title_color=E58A2B&text_color=F3F4F6" height="175" alt="Top Languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=Ibrahim-Nasser0&hide_border=true&background=15171E&ring=E58A2B&fire=F5A642&currStreakLabel=E58A2B&currStreakNum=F3F4F6&sideNums=F3F4F6&sideLabels=9CA3AF&dates=9CA3AF" height="175" alt="GitHub Streak" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ibrahim-Nasser0&theme=github_dark&utcOffset=2" height="175" alt="Productive Coding Hours" />
+<img src="https://streak-stats.demolab.com/?user=Ibrahim-Dawood0&hide_border=true&background=15171E&ring=E58A2B&fire=F5A642&currStreakLabel=E58A2B&currStreakNum=F3F4F6&sideNums=F3F4F6&sideLabels=9CA3AF&dates=9CA3AF" height="175" alt="GitHub Streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ibrahim-Dawood0&theme=github_dark&utcOffset=2" height="175" alt="Productive Coding Hours" />
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ibrahim-Nasser0&theme=github_dark" width="100%" alt="Profile Contribution Graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ibrahim-Dawood0&theme=github_dark" width="100%" alt="Profile Contribution Graph" />
 
 </div>
 
@@ -121,6 +121,6 @@
 
 ![Arabic](https://img.shields.io/badge/Arabic-Native-15171E?style=flat-square&color=E58A2B)
 ![English](https://img.shields.io/badge/English-Professional_Working_Proficiency-15171E?style=flat-square&color=F5A642)
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Ibrahim-Nasser0.Ibrahim-Nasser0&left_color=%2315171E&right_color=%23E58A2B)
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Ibrahim-Dawood0.Ibrahim-Dawood0&left_color=%2315171E&right_color=%23E58A2B)
 
 </div>
