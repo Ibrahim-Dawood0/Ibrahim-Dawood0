@@ -23,7 +23,7 @@
 
   <rect x="80" y="86" width="64" height="5" rx="2.5" fill="url(#accent)"/>
 
-  <text x="80" y="160" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="800" fill="#F3F4F6" letter-spacing="-1">Ibrahim Nasser</text>
+  <text x="80" y="160" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="800" fill="#F3F4F6" letter-spacing="-1">Ibrahim Dawood</text>
   <text x="80" y="206" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="500" fill="url(#accent)">Software &amp; Flutter Engineer</text>
   <text x="80" y="246" font-family="'Courier New', Consolas, monospace" font-size="19" fill="#9CA3AF">Clean Architecture  •  BLoC / Cubit  •  Offline-First  •  CI/CD</text>
   <circle cx="1060" cy="250" r="64" fill="none" stroke="#E58A2B" stroke-opacity="0.35" stroke-width="2"/>
