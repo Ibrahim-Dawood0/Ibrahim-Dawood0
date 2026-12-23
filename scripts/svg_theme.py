@@ -122,7 +122,8 @@ def fetch_graphql_user(query: str, login: str, user_agent: str) -> dict:
             if not gh_bin:
                 raise RuntimeError("Missing GITHUB_TOKEN environment variable and `gh` CLI is not installed.")
             raw = subprocess.check_output(
-                [gh_bin, "api", "graphql", "-f", f"query={query}", "-F", f"login={login}"],
+                [gh_bin, "api", "graphql", "--input", "-"],
+                input=json.dumps({"query": query, "variables": {"login": login}}),
                 text=True,
             )
             data = json.loads(raw)

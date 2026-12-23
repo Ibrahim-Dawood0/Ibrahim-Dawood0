@@ -92,7 +92,7 @@
   <rect x="32" y="64" width="472" height="184" rx="11" fill="#10171D" stroke="#1E2830" stroke-width="1"/>
   <rect x="48" y="78" width="8" height="8" rx="1.5" fill="#DDA15E" class="blink"/>
   <text x="64" y="86" class="mono" fill="#F3F5F6" font-size="12.5" font-weight="700">stats</text>
-  <text x="81.0" y="111" text-anchor="middle" class="mono" fill="#F3F5F6" font-size="13" font-weight="700">1088</text>
+  <text x="81.0" y="111" text-anchor="middle" class="mono" fill="#F3F5F6" font-size="13" font-weight="700">1090</text>
   <rect x="54" y="208" width="54" height="7" rx="1.5" fill="#2A6F7D" style="animation:pxWave 2.8s ease-in-out infinite 0.4s"/>
   <rect x="54" y="199" width="54" height="7" rx="1.5" fill="#2A6F7D" style="animation:pxWave 2.8s ease-in-out infinite 0.48s"/>
   <rect x="54" y="190" width="54" height="7" rx="1.5" fill="#2A6F7D" style="animation:pxWave 2.8s ease-in-out infinite 0.56s"/>
@@ -239,13 +239,13 @@
   <rect x="673" y="227.5" width="12" height="11.5" rx="1.8" fill="#64748B" style="animation:pxWave 3.6s ease-in-out infinite 1.48s"/>
   <rect x="706" y="104" width="10" height="10" rx="2" fill="#DDA15E"/>
   <text x="724" y="113.5" class="mono" fill="#F3F5F6" font-size="12">Dart</text>
-  <text x="908" y="113.5" text-anchor="end" class="mono" fill="#64748B" font-size="12">39.6%</text>
+  <text x="908" y="113.5" text-anchor="end" class="mono" fill="#64748B" font-size="12">39.4%</text>
   <rect x="706" y="131" width="10" height="10" rx="2" fill="#46A1B3"/>
   <text x="724" y="140.5" class="mono" fill="#F3F5F6" font-size="12">TypeScript</text>
-  <text x="908" y="140.5" text-anchor="end" class="mono" fill="#64748B" font-size="12">38.4%</text>
+  <text x="908" y="140.5" text-anchor="end" class="mono" fill="#64748B" font-size="12">38.2%</text>
   <rect x="706" y="158" width="10" height="10" rx="2" fill="#F3F5F6"/>
   <text x="724" y="167.5" class="mono" fill="#F3F5F6" font-size="12">Python</text>
-  <text x="908" y="167.5" text-anchor="end" class="mono" fill="#64748B" font-size="12">7.2%</text>
+  <text x="908" y="167.5" text-anchor="end" class="mono" fill="#64748B" font-size="12">7.7%</text>
   <rect x="706" y="185" width="10" height="10" rx="2" fill="#2A6F7D"/>
   <text x="724" y="194.5" class="mono" fill="#F3F5F6" font-size="12">C++</text>
   <text x="908" y="194.5" text-anchor="end" class="mono" fill="#64748B" font-size="12">4.1%</text>
@@ -589,14 +589,14 @@
   <rect x="714" y="307.0" width="11" height="10.2" rx="1.8" fill="#DDA15E"/>
   <rect x="714" y="320.0" width="11" height="10.2" rx="1.8" fill="#111920"/>
   <rect x="714" y="333.0" width="11" height="10.2" rx="1.8" fill="#163840"/>
-  <rect x="714" y="346.0" width="11" height="10.2" rx="1.8" fill="#2A6F7D"/>
+  <rect x="714" y="346.0" width="11" height="10.2" rx="1.8" fill="#DDA15E"/>
   <rect x="655" y="304" width="73" height="94" rx="4" fill="none" stroke="#E9B97E" stroke-width="1.4" style="animation:glowBox 2.2s ease-in-out infinite"/>
-  <text x="752" y="330" class="mono" fill="#E9B97E" font-size="22" font-weight="800">1147</text>
+  <text x="752" y="330" class="mono" fill="#E9B97E" font-size="22" font-weight="800">1149</text>
   <text x="752" y="348" class="mono" fill="#64748B" font-size="10.8">contributions this year</text>
   <text x="752" y="380" class="mono" fill="#F3F5F6" font-size="18" font-weight="700">2 days</text>
   <text x="752" y="396" class="mono" fill="#46A1B3" font-size="10.8">current streak</text>
 
-  <text x="914" y="428" text-anchor="end" class="mono" fill="#64748B" font-size="9.5">Updated 2026-12-23 20:43 UTC</text>
+  <text x="914" y="428" text-anchor="end" class="mono" fill="#64748B" font-size="9.5">Updated 2026-12-23 20:53 UTC</text>
 </g>
 
 <rect x="1" y="1" width="958" height="440" rx="16" ry="16" fill="none" stroke="url(#borderGrad-stats)" stroke-width="1.25"/>
