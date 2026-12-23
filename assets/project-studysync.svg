@@ -1,93 +1,150 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="296" viewBox="0 0 960 296" role="img" aria-label="StudySync — University Academic Platform">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="312" viewBox="0 0 960 312" role="img" aria-label="StudySync — University Academic Platform">
 <defs>
   <style>
-.serif{font-family:Georgia,"Playfair Display","Times New Roman",serif;}
-    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
-    .mono,.px{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;}
-    @keyframes pulseDot{0%,100%{opacity:1}50%{opacity:.35}}
-    .blink{animation:pulseDot 2.2s ease-in-out infinite}
-
+.serif{font-family:"Fraunces",Georgia,"Times New Roman",serif;}
+    .sans{font-family:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+    .mono,.px{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;}
+    @keyframes pulseDot{0%,100%{opacity:1}50%{opacity:.4}}
+    @keyframes pingRing{0%{transform:scale(1);opacity:.78}75%,100%{transform:scale(2.5);opacity:0}}
+    @keyframes haloBreath{0%,100%{opacity:.85}50%{opacity:.45}}
+    @keyframes dustTwinkle{0%,100%{opacity:.18}50%{opacity:.78}}
+    @keyframes sheenSweep{0%{transform:translateX(-180px)}65%,100%{transform:translateX(1140px)}}
+    @keyframes dashFlow{from{stroke-dashoffset:24}to{stroke-dashoffset:0}}
+    @keyframes spinSlow{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes spinRev{from{transform:rotate(360deg)}to{transform:rotate(0deg)}}
+    .blink{animation:pulseDot 2.4s ease-in-out infinite}
+    .ping-ring{animation:pingRing 2.2s cubic-bezier(0,0,.2,1) infinite}
+    .halo-breath{animation:haloBreath 5.5s ease-in-out infinite}
+    .dash-flow{stroke-dasharray:4 4;animation:dashFlow 1.1s linear infinite}
+    .spin-slow{animation:spinSlow 54s linear infinite}
+    .spin-rev{animation:spinRev 48s linear infinite}
+@keyframes kpiPulse{0%,100%{stroke-opacity:.85}50%{stroke-opacity:.35}}
+    @keyframes nodeBeat{0%,100%{border-color:#2A6F7D;opacity:1}50%{opacity:.78}}
   </style>
   <clipPath id="clip-proj-02">
-    <rect x="1" y="1" width="958" height="294" rx="14" ry="14"/>
+    <rect x="1" y="1" width="958" height="310" rx="16" ry="16"/>
   </clipPath>
-  <pattern id="grid-proj-02" width="24" height="24" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="0.8" fill="#272B3B" opacity="0.52"/>
+  <pattern id="grid-proj-02" width="64" height="64" patternUnits="userSpaceOnUse">
+    <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#F3F5F6" stroke-width="0.6" stroke-opacity="0.045"/>
   </pattern>
   <linearGradient id="borderGrad-proj-02" x1="0%" y1="0%" x2="100%" y2="100%">
-    <stop offset="0%" stop-color="#E2B46E" stop-opacity="0.72"/>
-    <stop offset="35%" stop-color="#232734" stop-opacity="0.95"/>
-    <stop offset="100%" stop-color="#8C6A35" stop-opacity="0.45"/>
+    <stop offset="0%" stop-color="#2A6F7D" stop-opacity="0.72"/>
+    <stop offset="48%" stop-color="#DDA15E" stop-opacity="0.52"/>
+    <stop offset="100%" stop-color="#2A6F7D" stop-opacity="0.65"/>
   </linearGradient>
-  <radialGradient id="glow-proj-02" cx="14%" cy="16%" r="58%">
-    <stop offset="0%" stop-color="#E2B46E" stop-opacity="0.11"/>
-    <stop offset="100%" stop-color="#0D0F15" stop-opacity="0"/>
+  <linearGradient id="idFrame-proj-02" x1="2" y1="2" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#46A1B3" stop-opacity="0.95"/>
+    <stop offset="55%" stop-color="#DDA15E" stop-opacity="0.7"/>
+    <stop offset="100%" stop-color="#2A6F7D" stop-opacity="0.85"/>
+  </linearGradient>
+  <radialGradient id="glowGold-proj-02" cx="82%" cy="24%" r="54%">
+    <stop offset="0%" stop-color="#DDA15E" stop-opacity="0.14"/>
+    <stop offset="52%" stop-color="#DDA15E" stop-opacity="0.04"/>
+    <stop offset="100%" stop-color="#090D10" stop-opacity="0"/>
   </radialGradient>
-  <linearGradient id="goldBar-proj-02" x1="0%" y1="0%" x2="0%" y2="100%">
-    <stop offset="0%" stop-color="#F5D79E"/>
-    <stop offset="50%" stop-color="#E2B46E"/>
-    <stop offset="100%" stop-color="#8C6A35"/>
+  <radialGradient id="glowTeal-proj-02" cx="18%" cy="80%" r="56%">
+    <stop offset="0%" stop-color="#2A6F7D" stop-opacity="0.22"/>
+    <stop offset="50%" stop-color="#2A6F7D" stop-opacity="0.06"/>
+    <stop offset="100%" stop-color="#090D10" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="accentSpine-proj-02" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#46A1B3"/>
+    <stop offset="50%" stop-color="#DDA15E"/>
+    <stop offset="100%" stop-color="#2A6F7D"/>
+  </linearGradient>
+  <linearGradient id="sheenGrad-proj-02" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#DDA15E" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#E9B97E" stop-opacity="0.75"/>
+    <stop offset="100%" stop-color="#46A1B3" stop-opacity="0"/>
   </linearGradient>
 
 </defs>
 
 <g clip-path="url(#clip-proj-02)">
-  <rect x="1" y="1" width="958" height="294" fill="#0D0F15"/>
-  <rect x="1" y="1" width="958" height="294" fill="url(#grid-proj-02)"/>
-  <rect x="1" y="1" width="958" height="294" fill="url(#glow-proj-02)"/>
-  <rect x="1.5" y="24" width="3.5" height="248" rx="1.75" fill="url(#goldBar-proj-02)"/>
-  <path d="M 16 14 L 28 14 M 16 14 L 16 26" stroke="#E2B46E" stroke-width="1.2" opacity="0.55" fill="none"/>
-  <path d="M 944 282 L 932 282 M 944 282 L 944 270" stroke="#E2B46E" stroke-width="1.2" opacity="0.55" fill="none"/>
-  <rect x="32" y="22" width="34" height="22" rx="5" fill="#1C170D" stroke="#8C6A35" stroke-width="1"/>
-  <text x="49.0" y="37" text-anchor="middle" class="mono" fill="#E2B46E" font-size="11.5" font-weight="700">02</text>
-  <text x="78" y="37" class="mono" fill="#737887" font-size="11.5">$ studysync --scu --mobile</text>
-  <rect x="786.0" y="21" width="142.0" height="24" rx="12" fill="#1E170B" stroke="#E2B46E" stroke-width="1"/>
-  <circle cx="800.0" cy="33" r="3.4" fill="#E2B46E" class="blink"/>
-  <text x="811.0" y="36.5" class="mono" fill="#E2B46E" font-size="10" font-weight="700">PRIVATE · SCU</text>
+  <rect x="1" y="1" width="958" height="310" fill="#090D10"/>
+  <rect x="1" y="1" width="958" height="310" fill="url(#grid-proj-02)"/>
+  <rect x="1" y="1" width="958" height="310" fill="url(#glowTeal-proj-02)" class="halo-breath"/>
+  <rect x="1" y="1" width="958" height="310" fill="url(#glowGold-proj-02)" class="halo-breath" style="animation-delay:2.6s"/>
+  <circle cx="76.8" cy="68.6" r="1.0" fill="#DDA15E" style="animation:dustTwinkle 3.8s ease-in-out infinite 0.0s"/>
+  <circle cx="172.8" cy="243.4" r="0.85" fill="#F3F5F6" style="animation:dustTwinkle 4.4s ease-in-out infinite 0.9s"/>
+  <circle cx="259.2" cy="43.7" r="1.1" fill="#F3F5F6" style="animation:dustTwinkle 3.5s ease-in-out infinite 1.7s"/>
+  <circle cx="374.4" cy="268.3" r="0.9" fill="#DDA15E" style="animation:dustTwinkle 4.9s ease-in-out infinite 0.5s"/>
+  <circle cx="499.2" cy="59.3" r="0.85" fill="#F3F5F6" style="animation:dustTwinkle 4.1s ease-in-out infinite 2.2s"/>
+  <circle cx="614.4" cy="252.7" r="1.05" fill="#DDA15E" style="animation:dustTwinkle 3.7s ease-in-out infinite 1.1s"/>
+  <circle cx="729.6" cy="49.9" r="0.9" fill="#F3F5F6" style="animation:dustTwinkle 4.6s ease-in-out infinite 2.7s"/>
+  <circle cx="835.2" cy="212.2" r="1.1" fill="#DDA15E" style="animation:dustTwinkle 3.9s ease-in-out infinite 0.4s"/>
+  <circle cx="892.8" cy="93.6" r="0.85" fill="#F3F5F6" style="animation:dustTwinkle 4.3s ease-in-out infinite 1.9s"/>
+  <circle cx="124.8" cy="162.2" r="0.8" fill="#F3F5F6" style="animation:dustTwinkle 5.1s ease-in-out infinite 2.4s"/>
+  
+  <rect x="0" y="1" width="160" height="1.5" fill="url(#sheenGrad-proj-02)" style="animation:sheenSweep 7.5s cubic-bezier(.4,0,.2,1) infinite 1.2s"/>
+  <path d="M 16 14 L 27 14 M 16 14 L 16 25" stroke="#46A1B3" stroke-width="1.2" opacity="0.55" fill="none"/>
+  <path d="M 944 298 L 933 298 M 944 298 L 944 287" stroke="#DDA15E" stroke-width="1.2" opacity="0.55" fill="none"/>
+  <!-- Stepped Architectural Folder Tab (Portfolio FolderProjectCard Style) -->
+  <path d="M 32 50 L 32 30 Q 32 21 41 21 L 166 21 Q 178 21 180 33 L 188 50" fill="#121A21" stroke="#8F6534" stroke-width="1.1"/>
+  <circle cx="48" cy="35.5" r="3" fill="#DDA15E" class="blink"/>
+  <text x="59" y="39" class="mono" fill="#E9B97E" font-size="10.2" font-weight="700">02  ·  STUDYSYNC</text>
+
+  <!-- Platform Chips & Live Ping Badge -->
+  
+<rect x="202.0" y="22" width="59.1" height="21" rx="10.5" fill="#10171D" stroke="#1E2830" stroke-width="1"/>
+  <circle cx="212.0" cy="32.5" r="2.6" fill="#46A1B3"/>
+  <text x="219.0" y="35.8" class="mono" fill="#98A8B3" font-size="9.5">Mobile</text>  <rect x="267.1" y="22" width="41.5" height="21" rx="10.5" fill="#10171D" stroke="#1E2830" stroke-width="1"/>
+  <circle cx="277.1" cy="32.5" r="2.6" fill="#46A1B3"/>
+  <text x="284.1" y="35.8" class="mono" fill="#98A8B3" font-size="9.5">Web</text>
+  <rect x="784.0" y="20.5" width="144.0" height="24" rx="12" fill="#1A140C" stroke="#DDA15E" stroke-opacity="0.55" stroke-width="1"/>
+  <g transform="translate(799.0, 32.5)">
+    <circle cx="0" cy="0" r="3.4" fill="#DDA15E" class="ping-ring"/>
+    <circle cx="0" cy="0" r="3.4" fill="#DDA15E"/>
+  </g>
+  <text x="810.0" y="36.0" class="mono" fill="#DDA15E" font-size="9.8" font-weight="700">PRIVATE · SCU</text>
+
+  <!-- Main Elevated Folder Sheet -->
+  <path d="M 32 50 L 916 50 Q 928 50 928 62 L 928 282 Q 928 294 916 294 L 44 294 Q 32 294 32 282 Z" fill="#10171D" stroke="#2C3A45" stroke-width="1.1"/>
+  <path d="M 32.5 50 L 187 50" stroke="#121A21" stroke-width="2.2"/>
 
   <!-- Left Content -->
-  <text x="32" y="82" class="sans" fill="#F4F1EA" font-size="20" font-weight="700">StudySync — University Academic Platform</text>
-  <text x="32" y="104" class="mono" fill="#E2B46E" font-size="11.8" font-weight="600">Team Lead &amp; Mobile Developer</text>
-  <text x="32" y="129" class="sans" fill="#B4B8C5" font-size="12.0">University platform for SCU combining a web portal, backend services &amp; offline app.</text>
+  <text x="48" y="88" class="sans" fill="#F3F5F6" font-size="19.5" font-weight="700">StudySync — University Academic Platform</text>
+  <text x="48" y="110" class="mono" fill="#DDA15E" font-size="11.5" font-weight="600">Team Lead &amp; Mobile Developer</text>
+  <text x="48" y="135" class="sans" fill="#98A8B3" font-size="11.8">University platform for SCU combining a web portal, backend services &amp; offline app.</text>
 
-  <line x1="32" y1="145" x2="596" y2="145" stroke="#232734" stroke-width="1"/>
-
-  
-<polygon points="36,163 40,167 36,171 32,167" fill="#E2B46E"/>
-  <text x="50" y="171" class="sans" fill="#B4B8C5" font-size="11.8">Flutter app for Students, Instructors &amp; Admins with BLoC/Cubit &amp; QR attendance.</text>  <polygon points="36,192 40,196 36,200 32,196" fill="#E2B46E"/>
-  <text x="50" y="200" class="sans" fill="#B4B8C5" font-size="11.8">3-branch GitHub Actions CI/CD (dev -&gt; test -&gt; main) for Split-ABI &amp; AAB builds.</text>
-  <rect x="32.0" y="224.0" width="56.2" height="22" rx="5" fill="#12151E" stroke="#232734" stroke-width="1"/><text x="60.1" y="239.0" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.8">Flutter</text>
-  <rect x="94.2" y="224.0" width="86.3" height="22" rx="5" fill="#12151E" stroke="#232734" stroke-width="1"/><text x="137.3" y="239.0" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.8">BLoC / Cubit</text>
-  <rect x="186.5" y="224.0" width="92.4" height="22" rx="5" fill="#12151E" stroke="#232734" stroke-width="1"/><text x="232.7" y="239.0" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.8">Offline-First</text>
-  <rect x="284.9" y="224.0" width="44.1" height="22" rx="5" fill="#12151E" stroke="#232734" stroke-width="1"/><text x="306.9" y="239.0" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.8">GetIt</text>
-  <rect x="335.0" y="224.0" width="56.2" height="22" rx="5" fill="#12151E" stroke="#232734" stroke-width="1"/><text x="363.1" y="239.0" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.8">Next.js</text>
-  <rect x="397.2" y="224.0" width="98.4" height="22" rx="5" fill="#12151E" stroke="#232734" stroke-width="1"/><text x="446.4" y="239.0" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.8">GitHub Actions</text>
-
-  <!-- Right Telemetry Panel -->
-  <rect x="616" y="64" width="312" height="210" rx="10" fill="#12151E" stroke="#232734" stroke-width="1"/>
-  <circle cx="632" cy="82" r="3" fill="#E2B46E"/>
-  <text x="642" y="86" class="mono" fill="#F5D79E" font-size="10.2" font-weight="700" letter-spacing="0.9">RELEASE PIPELINE</text>
+  <line x1="48" y1="151" x2="594" y2="151" stroke="#1E2830" stroke-width="1"/>
 
   
-<rect x="632" y="100" width="88" height="56" rx="7" fill="#0D0F15" stroke="#232734" stroke-width="1"/>
-  <text x="676.0" y="124" text-anchor="middle" class="mono" fill="#E2B46E" font-size="13" font-weight="700">3 Roles</text>
-  <text x="676.0" y="143" text-anchor="middle" class="sans" fill="#737887" font-size="9.5">Multi-Tenant</text>  <rect x="728" y="100" width="88" height="56" rx="7" fill="#0D0F15" stroke="#232734" stroke-width="1"/>
-  <text x="772.0" y="124" text-anchor="middle" class="mono" fill="#E2B46E" font-size="13" font-weight="700">3-Branch</text>
-  <text x="772.0" y="143" text-anchor="middle" class="sans" fill="#737887" font-size="9.5">CI/CD Flow</text>  <rect x="824" y="100" width="88" height="56" rx="7" fill="#0D0F15" stroke="#232734" stroke-width="1"/>
-  <text x="868.0" y="124" text-anchor="middle" class="mono" fill="#E2B46E" font-size="13" font-weight="700">Offline</text>
-  <text x="868.0" y="143" text-anchor="middle" class="sans" fill="#737887" font-size="9.5">Local Sync</text>
-  
-<rect x="632" y="176" width="84" height="32" rx="6" fill="#171B26" stroke="#8C6A35" stroke-width="0.9"/>
-  <text x="674.0" y="195.5" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.0">dev</text>  <line x1="718" y1="192" x2="726" y2="192" stroke="#E2B46E" stroke-width="1.2"/>
-  <polygon points="726,189 729,192 726,195" fill="#E2B46E"/>  <rect x="730" y="176" width="84" height="32" rx="6" fill="#171B26" stroke="#8C6A35" stroke-width="0.9"/>
-  <text x="772.0" y="195.5" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.0">test</text>  <line x1="816" y1="192" x2="824" y2="192" stroke="#E2B46E" stroke-width="1.2"/>
-  <polygon points="824,189 827,192 824,195" fill="#E2B46E"/>  <rect x="828" y="176" width="84" height="32" rx="6" fill="#171B26" stroke="#8C6A35" stroke-width="0.9"/>
-  <text x="870.0" y="195.5" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.0">main -&gt; AAB</text>
+<polygon points="52,169 56,173 52,177 48,173" fill="#46A1B3"/>
+  <text x="66" y="177" class="sans" fill="#98A8B3" font-size="11.6">Flutter app for Students, Instructors &amp; Admins with BLoC/Cubit &amp; QR attendance.</text>  <polygon points="52,198 56,202 52,206 48,202" fill="#DDA15E"/>
+  <text x="66" y="206" class="sans" fill="#98A8B3" font-size="11.6">3-branch GitHub Actions CI/CD (dev -&gt; test -&gt; main) for Split-ABI &amp; AAB builds.</text>
+  <rect x="48.0" y="230.0" width="55.3" height="22" rx="6" fill="#152129" stroke="#1E2830" stroke-width="1"/><text x="75.7" y="245.0" text-anchor="middle" class="mono" fill="#F3F5F6" font-size="9.7">Flutter</text>
+  <rect x="109.3" y="230.0" width="85.1" height="22" rx="6" fill="#152129" stroke="#1E2830" stroke-width="1"/><text x="151.8" y="245.0" text-anchor="middle" class="mono" fill="#F3F5F6" font-size="9.7">BLoC / Cubit</text>
+  <rect x="200.4" y="230.0" width="91.1" height="22" rx="6" fill="#152129" stroke="#1E2830" stroke-width="1"/><text x="245.9" y="245.0" text-anchor="middle" class="mono" fill="#F3F5F6" font-size="9.7">Offline-First</text>
+  <rect x="297.5" y="230.0" width="43.3" height="22" rx="6" fill="#152129" stroke="#1E2830" stroke-width="1"/><text x="319.1" y="245.0" text-anchor="middle" class="mono" fill="#F3F5F6" font-size="9.7">GetIt</text>
+  <rect x="346.8" y="230.0" width="55.3" height="22" rx="6" fill="#152129" stroke="#1E2830" stroke-width="1"/><text x="374.4" y="245.0" text-anchor="middle" class="mono" fill="#F3F5F6" font-size="9.7">Next.js</text>
+  <rect x="408.1" y="230.0" width="97.0" height="22" rx="6" fill="#152129" stroke="#1E2830" stroke-width="1"/><text x="456.6" y="245.0" text-anchor="middle" class="mono" fill="#F3F5F6" font-size="9.7">GitHub Actions</text>
 
-  <line x1="632" y1="228" x2="912" y2="228" stroke="#232734" stroke-width="1"/>
-  <text x="632" y="252" class="mono" fill="#737887" font-size="10.2">PRODUCTION GRADE</text>
-  <text x="912" y="252" text-anchor="end" class="mono" fill="#E2B46E" font-size="10.2" font-weight="600">3AMI Team · SCU &#8599;</text>
+  <!-- Right Deep Visual Telemetry Stage -->
+  <rect x="612" y="66" width="298" height="212" rx="12" fill="#070B0E" stroke="#1E2830" stroke-width="1"/>
+  <circle cx="628" cy="84" r="3" fill="#46A1B3" class="blink"/>
+  <text x="639" y="88" class="mono" fill="#E9B97E" font-size="10" font-weight="700" letter-spacing="0.9">RELEASE PIPELINE</text>
+
+  
+<rect x="626" y="104" width="84" height="56" rx="8" fill="#10171D" stroke="#8F6534" stroke-width="1" style="animation:kpiPulse 3.6s ease-in-out infinite 0.0s"/>
+  <text x="668.0" y="128" text-anchor="middle" class="mono" fill="#E9B97E" font-size="12.6" font-weight="700">3 Roles</text>
+  <text x="668.0" y="146" text-anchor="middle" class="sans" fill="#64748B" font-size="9.3">Multi-Tenant</text>  <rect x="718" y="104" width="84" height="56" rx="8" fill="#10171D" stroke="#46A1B3" stroke-width="1" style="animation:kpiPulse 3.6s ease-in-out infinite 0.55s"/>
+  <text x="760.0" y="128" text-anchor="middle" class="mono" fill="#E9B97E" font-size="12.6" font-weight="700">3-Branch</text>
+  <text x="760.0" y="146" text-anchor="middle" class="sans" fill="#64748B" font-size="9.3">CI/CD Flow</text>  <rect x="810" y="104" width="84" height="56" rx="8" fill="#10171D" stroke="#8F6534" stroke-width="1" style="animation:kpiPulse 3.6s ease-in-out infinite 1.1s"/>
+  <text x="852.0" y="128" text-anchor="middle" class="mono" fill="#E9B97E" font-size="12.6" font-weight="700">Offline</text>
+  <text x="852.0" y="146" text-anchor="middle" class="sans" fill="#64748B" font-size="9.3">Local Sync</text>
+  
+<rect x="626" y="180" width="80" height="32" rx="7" fill="#121A21" stroke="#2A6F7D" stroke-width="1" style="animation:nodeBeat 3s ease-in-out infinite 0.0s"/>
+  <text x="666.0" y="199.5" text-anchor="middle" class="mono" fill="#F3F5F6" font-size="8.8">dev</text>  <line x1="707" y1="196" x2="717" y2="196" stroke="#46A1B3" stroke-width="1.3" class="dash-flow"/>
+  <polygon points="716,193 720,196 716,199" fill="#DDA15E"/>  <rect x="720" y="180" width="80" height="32" rx="7" fill="#121A21" stroke="#2A6F7D" stroke-width="1" style="animation:nodeBeat 3s ease-in-out infinite 0.4s"/>
+  <text x="760.0" y="199.5" text-anchor="middle" class="mono" fill="#F3F5F6" font-size="8.8">test</text>  <line x1="801" y1="196" x2="811" y2="196" stroke="#46A1B3" stroke-width="1.3" class="dash-flow"/>
+  <polygon points="810,193 814,196 810,199" fill="#DDA15E"/>  <rect x="814" y="180" width="80" height="32" rx="7" fill="#121A21" stroke="#2A6F7D" stroke-width="1" style="animation:nodeBeat 3s ease-in-out infinite 0.8s"/>
+  <text x="854.0" y="199.5" text-anchor="middle" class="mono" fill="#F3F5F6" font-size="8.8">main -&gt; AAB</text>
+
+  <line x1="626" y1="232" x2="896" y2="232" stroke="#1E2830" stroke-width="1"/>
+  <text x="626" y="256" class="mono" fill="#64748B" font-size="9.8">PRODUCTION GRADE</text>
+  <text x="896" y="256" text-anchor="end" class="mono" fill="#DDA15E" font-size="10" font-weight="600">3AMI Team · SCU &#8599;</text>
 </g>
 
-<rect x="1" y="1" width="958" height="294" rx="14" ry="14" fill="none" stroke="url(#borderGrad-proj-02)" stroke-width="1.2"/>
+<rect x="1" y="1" width="958" height="310" rx="16" ry="16" fill="none" stroke="url(#borderGrad-proj-02)" stroke-width="1.25"/>
 </svg>

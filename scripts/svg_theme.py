@@ -5,36 +5,74 @@ import shutil
 import subprocess
 import urllib.request
 
-# === Portfolio Identity: Obsidian & Warm Gold ===
+# === Portfolio Identity: Obsidian Studio + Champagne Gold + Petrol Teal ===
+# Calibrated directly to portfolio-next (`src/app/globals.css`, `BrandLogo.tsx`, `AuroraBackground.tsx`)
 WIDTH = 960
 
-BG_CARD = "#0D0F15"
-BG_PANEL = "#12151E"
-BG_INNER = "#171B26"
-BORDER_SUBTLE = "#232734"
+BG_CARD = "#090D10"       # --bg (Obsidian Studio Canvas)
+BG_ELEV = "#10171D"       # --bg-elev (Elevated Card Surface)
+BG_PANEL = "#10171D"      # Alias for elevated panels
+BG_HOVER = "#152129"      # --bg-elev-hover (Active / Nested Surface)
+BG_INNER = "#0B1116"      # Deep capsule / BrandLogo fill
+BG_DEEP = "#070B0E"       # Visual stage backdrop
+BG_TAB = "#121A21"        # Folder-tab fill
 
-GOLD = "#E2B46E"
-GOLD_LIGHT = "#F5D79E"
-GOLD_DIM = "#8C6A35"
-GOLD_DARK = "#5C3A11"
+BORDER_SUBTLE = "#1E2830" # Hairline border over #090D10 / #10171D
+BORDER_STRONG = "#2C3A45"
 
-TEXT_PRIMARY = "#F4F1EA"
-TEXT_SECONDARY = "#B4B8C5"
-TEXT_MUTED = "#737887"
+GOLD = "#DDA15E"          # --accent (Champagne Gold)
+GOLD_LIGHT = "#E9B97E"    # --accent-light
+GOLD_DIM = "#8F6534"
+GOLD_DARK = "#4A341B"
+
+TEAL = "#2A6F7D"          # --accent-secondary (Petrol Teal)
+TEAL_LIGHT = "#46A1B3"    # Bright Petrol Teal (BrandLogo core)
+TEAL_DARK = "#163840"
+
+TEXT_PRIMARY = "#F3F5F6"  # --fg (Ivory)
+TEXT_SECONDARY = "#98A8B3" # --fg-muted
+TEXT_MUTED = "#64748B"    # --fg-faint
 
 GREEN = "#34D399"
-GREEN_BG = "#0A1F18"
-AMBER = "#E2B46E"
-AMBER_BG = "#1E170B"
-EMPTY_CELL = "#161822"
+GREEN_BG = "#081C18"
+AMBER = "#DDA15E"
+AMBER_BG = "#1A140C"
+TEAL_BG = "#0B1D22"
+EMPTY_CELL = "#111920"
 
 FONT_DEFS = """
-    .serif{font-family:Georgia,"Playfair Display","Times New Roman",serif;}
-    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
-    .mono,.px{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;}
-    @keyframes pulseDot{0%,100%{opacity:1}50%{opacity:.35}}
-    .blink{animation:pulseDot 2.2s ease-in-out infinite}
+    .serif{font-family:"Fraunces",Georgia,"Times New Roman",serif;}
+    .sans{font-family:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+    .mono,.px{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;}
+    @keyframes pulseDot{0%,100%{opacity:1}50%{opacity:.4}}
+    @keyframes pingRing{0%{transform:scale(1);opacity:.78}75%,100%{transform:scale(2.5);opacity:0}}
+    @keyframes haloBreath{0%,100%{opacity:.85}50%{opacity:.45}}
+    @keyframes dustTwinkle{0%,100%{opacity:.18}50%{opacity:.78}}
+    @keyframes sheenSweep{0%{transform:translateX(-180px)}65%,100%{transform:translateX(1140px)}}
+    @keyframes dashFlow{from{stroke-dashoffset:24}to{stroke-dashoffset:0}}
+    @keyframes spinSlow{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    @keyframes spinRev{from{transform:rotate(360deg)}to{transform:rotate(0deg)}}
+    .blink{animation:pulseDot 2.4s ease-in-out infinite}
+    .ping-ring{animation:pingRing 2.2s cubic-bezier(0,0,.2,1) infinite}
+    .halo-breath{animation:haloBreath 5.5s ease-in-out infinite}
+    .dash-flow{stroke-dasharray:4 4;animation:dashFlow 1.1s linear infinite}
+    .spin-slow{animation:spinSlow 54s linear infinite}
+    .spin-rev{animation:spinRev 48s linear infinite}
 """.strip()
+
+# Deterministic studio dust starfield coordinates (x_pct, y_pct, radius, is_gold, delay_s, dur_s)
+DUST_SPECKS = [
+    (0.08, 0.22, 1.0, True, 0.0, 3.8),
+    (0.18, 0.78, 0.85, False, 0.9, 4.4),
+    (0.27, 0.14, 1.1, False, 1.7, 3.5),
+    (0.39, 0.86, 0.9, True, 0.5, 4.9),
+    (0.52, 0.19, 0.85, False, 2.2, 4.1),
+    (0.64, 0.81, 1.05, True, 1.1, 3.7),
+    (0.76, 0.16, 0.9, False, 2.7, 4.6),
+    (0.87, 0.68, 1.1, True, 0.4, 3.9),
+    (0.93, 0.30, 0.85, False, 1.9, 4.3),
+    (0.13, 0.52, 0.8, False, 2.4, 5.1),
+]
 
 
 def esc(text: str) -> str:
@@ -94,6 +132,30 @@ def fetch_graphql_user(query: str, login: str, user_agent: str) -> dict:
     return data["data"]["user"]
 
 
+def render_brand_mark(x: float, y: float, uid: str, size: float = 28.0) -> str:
+    """Render portfolio-next 'ID' BrandLogo SVG scaled cleanly to `size`."""
+    scale = size / 40.0
+    return f"""<g transform="translate({x}, {y}) scale({scale:.4f})">
+    <rect x="1.5" y="1.5" width="37" height="37" rx="10" fill="{BG_INNER}" stroke="url(#idFrame-{uid})" stroke-width="1.35"/>
+    <rect x="7.5" y="10.5" width="4.4" height="19" rx="1.1" fill="{TEXT_PRIMARY}"/>
+    <path d="M15.6 10.5H22.4C29.1 10.5 33.4 14.3 33.4 20C33.4 25.7 29.1 29.5 22.4 29.5H15.6V25.4H22C26.4 25.4 29 23.3 29 20C29 16.7 26.4 14.6 22 14.6H15.6V10.5Z" fill="{GOLD}"/>
+    <path d="M15.6 16.3H19.4L23.1 20L19.4 23.7H15.6V16.3Z" fill="{TEAL_LIGHT}"/>
+  </g>"""
+
+
+def render_dust_field(width: int, height: int) -> str:
+    out = []
+    for xp, yp, r, is_gold, delay, dur in DUST_SPECKS:
+        cx = round(xp * width, 1)
+        cy = round(yp * height, 1)
+        fill = GOLD if is_gold else TEXT_PRIMARY
+        out.append(
+            f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{fill}" '
+            f'style="animation:dustTwinkle {dur}s ease-in-out infinite {delay}s"/>'
+        )
+    return "\n  ".join(out)
+
+
 def wrap_svg_card(
     uid: str,
     height: int,
@@ -102,56 +164,107 @@ def wrap_svg_card(
     extra_styles: str = "",
     extra_defs: str = "",
     spine: bool = True,
-    glow_cx: str = "14%",
+    glow_cx: str = "84%",
     glow_cy: str = "16%",
+    teal_cx: str = "14%",
+    teal_cy: str = "86%",
+    width: int = WIDTH,
+    top_sheen: bool = True,
 ) -> str:
-    """Wrap card body in a transparent-corner Obsidian & Warm Gold SVG shell."""
+    """Wrap card body in an animated Obsidian Studio + Gold + Petrol Teal SVG shell."""
     spine_svg = (
-        f'<rect x="1.5" y="24" width="3.5" height="{height - 48}" rx="1.75" fill="url(#goldBar-{uid})"/>'
+        f'<rect x="1.5" y="22" width="3" height="{height - 44}" rx="1.5" fill="url(#accentSpine-{uid})"/>'
         if spine
         else ""
     )
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{height}" viewBox="0 0 {WIDTH} {height}" role="img" aria-label="{esc(aria_label)}">
+    sheen_svg = (
+        f'<rect x="0" y="1" width="160" height="1.5" fill="url(#sheenGrad-{uid})" '
+        f'style="animation:sheenSweep 7.5s cubic-bezier(.4,0,.2,1) infinite 1.2s"/>'
+        if top_sheen
+        else ""
+    )
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{esc(aria_label)}">
 <defs>
   <style>
 {FONT_DEFS}
 {extra_styles}
   </style>
   <clipPath id="clip-{uid}">
-    <rect x="1" y="1" width="{WIDTH - 2}" height="{height - 2}" rx="14" ry="14"/>
+    <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="16" ry="16"/>
   </clipPath>
-  <pattern id="grid-{uid}" width="24" height="24" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="0.8" fill="#272B3B" opacity="0.52"/>
+  <pattern id="grid-{uid}" width="64" height="64" patternUnits="userSpaceOnUse">
+    <path d="M 64 0 L 0 0 0 64" fill="none" stroke="{TEXT_PRIMARY}" stroke-width="0.6" stroke-opacity="0.045"/>
   </pattern>
   <linearGradient id="borderGrad-{uid}" x1="0%" y1="0%" x2="100%" y2="100%">
-    <stop offset="0%" stop-color="{GOLD}" stop-opacity="0.72"/>
-    <stop offset="35%" stop-color="{BORDER_SUBTLE}" stop-opacity="0.95"/>
-    <stop offset="100%" stop-color="{GOLD_DIM}" stop-opacity="0.45"/>
+    <stop offset="0%" stop-color="{TEAL}" stop-opacity="0.72"/>
+    <stop offset="48%" stop-color="{GOLD}" stop-opacity="0.52"/>
+    <stop offset="100%" stop-color="{TEAL}" stop-opacity="0.65"/>
   </linearGradient>
-  <radialGradient id="glow-{uid}" cx="{glow_cx}" cy="{glow_cy}" r="58%">
-    <stop offset="0%" stop-color="{GOLD}" stop-opacity="0.11"/>
+  <linearGradient id="idFrame-{uid}" x1="2" y1="2" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="{TEAL_LIGHT}" stop-opacity="0.95"/>
+    <stop offset="55%" stop-color="{GOLD}" stop-opacity="0.7"/>
+    <stop offset="100%" stop-color="{TEAL}" stop-opacity="0.85"/>
+  </linearGradient>
+  <radialGradient id="glowGold-{uid}" cx="{glow_cx}" cy="{glow_cy}" r="54%">
+    <stop offset="0%" stop-color="{GOLD}" stop-opacity="0.14"/>
+    <stop offset="52%" stop-color="{GOLD}" stop-opacity="0.04"/>
     <stop offset="100%" stop-color="{BG_CARD}" stop-opacity="0"/>
   </radialGradient>
-  <linearGradient id="goldBar-{uid}" x1="0%" y1="0%" x2="0%" y2="100%">
-    <stop offset="0%" stop-color="{GOLD_LIGHT}"/>
+  <radialGradient id="glowTeal-{uid}" cx="{teal_cx}" cy="{teal_cy}" r="56%">
+    <stop offset="0%" stop-color="{TEAL}" stop-opacity="0.22"/>
+    <stop offset="50%" stop-color="{TEAL}" stop-opacity="0.06"/>
+    <stop offset="100%" stop-color="{BG_CARD}" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="accentSpine-{uid}" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="{TEAL_LIGHT}"/>
     <stop offset="50%" stop-color="{GOLD}"/>
-    <stop offset="100%" stop-color="{GOLD_DIM}"/>
+    <stop offset="100%" stop-color="{TEAL}"/>
+  </linearGradient>
+  <linearGradient id="sheenGrad-{uid}" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="{GOLD}" stop-opacity="0"/>
+    <stop offset="50%" stop-color="{GOLD_LIGHT}" stop-opacity="0.75"/>
+    <stop offset="100%" stop-color="{TEAL_LIGHT}" stop-opacity="0"/>
   </linearGradient>
 {extra_defs}
 </defs>
 
 <g clip-path="url(#clip-{uid})">
-  <rect x="1" y="1" width="{WIDTH - 2}" height="{height - 2}" fill="{BG_CARD}"/>
-  <rect x="1" y="1" width="{WIDTH - 2}" height="{height - 2}" fill="url(#grid-{uid})"/>
-  <rect x="1" y="1" width="{WIDTH - 2}" height="{height - 2}" fill="url(#glow-{uid})"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" fill="{BG_CARD}"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" fill="url(#grid-{uid})"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" fill="url(#glowTeal-{uid})" class="halo-breath"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" fill="url(#glowGold-{uid})" class="halo-breath" style="animation-delay:2.6s"/>
+  {render_dust_field(width, height)}
   {spine_svg}
-  <path d="M 16 14 L 28 14 M 16 14 L 16 26" stroke="{GOLD}" stroke-width="1.2" opacity="0.55" fill="none"/>
-  <path d="M {WIDTH - 16} {height - 14} L {WIDTH - 28} {height - 14} M {WIDTH - 16} {height - 14} L {WIDTH - 16} {height - 26}" stroke="{GOLD}" stroke-width="1.2" opacity="0.55" fill="none"/>
+  {sheen_svg}
+  <path d="M 16 14 L 27 14 M 16 14 L 16 25" stroke="{TEAL_LIGHT}" stroke-width="1.2" opacity="0.55" fill="none"/>
+  <path d="M {width - 16} {height - 14} L {width - 27} {height - 14} M {width - 16} {height - 14} L {width - 16} {height - 25}" stroke="{GOLD}" stroke-width="1.2" opacity="0.55" fill="none"/>
 {body}
 </g>
 
-<rect x="1" y="1" width="{WIDTH - 2}" height="{height - 2}" rx="14" ry="14" fill="none" stroke="url(#borderGrad-{uid})" stroke-width="1.2"/>
+<rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="16" ry="16" fill="none" stroke="url(#borderGrad-{uid})" stroke-width="1.25"/>
 </svg>'''
+
+
+def live_badge(
+    x_right: float,
+    y: float,
+    text: str,
+    color: str = GREEN,
+    bg: str = GREEN_BG,
+) -> str:
+    """Render an animated ping-ripple status pill aligned to x_right."""
+    bw = max(144, est_mono_w(text, 9.8) + 36)
+    bx = x_right - bw
+    cx = bx + 15
+    cy = y + 12
+    return (
+        f'<rect x="{bx:.1f}" y="{y}" width="{bw:.1f}" height="24" rx="12" fill="{bg}" stroke="{color}" stroke-opacity="0.55" stroke-width="1"/>\n'
+        f'  <g transform="translate({cx:.1f}, {cy:.1f})">\n'
+        f'    <circle cx="0" cy="0" r="3.4" fill="{color}" class="ping-ring"/>\n'
+        f'    <circle cx="0" cy="0" r="3.4" fill="{color}"/>\n'
+        f'  </g>\n'
+        f'  <text x="{bx + 26:.1f}" y="{y + 15.5}" class="mono" fill="{color}" font-size="9.8" font-weight="700">{esc(text)}</text>'
+    )
 
 
 def top_header(
@@ -160,23 +273,18 @@ def top_header(
     badge: str = "",
     badge_color: str = GREEN,
     badge_bg: str = GREEN_BG,
-    y: int = 24,
+    y: int = 22,
 ) -> str:
-    """Render standard [index] $ command header and optional right status badge."""
-    idx_w = max(34, int(est_mono_w(index_label, 11.5) + 18))
+    """Render portfolio-style // index | cmd header and animated live badge."""
+    idx_txt = f"// {index_label}"
+    idx_w = max(46, int(est_mono_w(idx_txt, 10.8) + 18))
     parts = [
-        f'<rect x="32" y="{y}" width="{idx_w}" height="22" rx="5" fill="#1C170D" stroke="{GOLD_DIM}" stroke-width="1"/>',
-        f'<text x="{32 + idx_w / 2:.1f}" y="{y + 15}" text-anchor="middle" class="mono" fill="{GOLD}" font-size="11.5" font-weight="700">{esc(index_label)}</text>',
-        f'<text x="{32 + idx_w + 12}" y="{y + 15}" class="mono" fill="{TEXT_MUTED}" font-size="11.5">$ {esc(cmd)}</text>',
+        f'<rect x="32" y="{y}" width="{idx_w}" height="23" rx="11.5" fill="{BG_HOVER}" stroke="{GOLD_DIM}" stroke-width="1"/>',
+        f'<text x="{32 + idx_w / 2:.1f}" y="{y + 15}" text-anchor="middle" class="mono" fill="{GOLD_LIGHT}" font-size="10.5" font-weight="700">{esc(idx_txt)}</text>',
+        f'<text x="{32 + idx_w + 12}" y="{y + 15}" class="mono" fill="{TEXT_SECONDARY}" font-size="11">$ {esc(cmd)}</text>',
     ]
     if badge:
-        bw = max(142, est_mono_w(badge, 10.0) + 34)
-        bx = 928 - bw
-        parts.extend([
-            f'<rect x="{bx:.1f}" y="{y - 1}" width="{bw:.1f}" height="24" rx="12" fill="{badge_bg}" stroke="{badge_color}" stroke-width="1"/>',
-            f'<circle cx="{bx + 14:.1f}" cy="{y + 11}" r="3.4" fill="{badge_color}" class="blink"/>',
-            f'<text x="{bx + 25:.1f}" y="{y + 14.5}" class="mono" fill="{badge_color}" font-size="10" font-weight="700">{esc(badge)}</text>',
-        ])
+        parts.append(live_badge(928, y - 0.5, badge, badge_color, badge_bg))
     return "\n  ".join(parts)
 
 
@@ -190,7 +298,7 @@ def render_pills(
     gap_x: float = 7.0,
     gap_y: float = 7.0,
     pad_x: float = 16.0,
-    fill: str = BG_PANEL,
+    fill: str = BG_ELEV,
     stroke: str = BORDER_SUBTLE,
     text_color: str = TEXT_PRIMARY,
 ) -> tuple[str, float]:
@@ -204,7 +312,7 @@ def render_pills(
             cx = float(x_start)
             cy += height + gap_y
         out.append(
-            f'<rect x="{cx:.1f}" y="{cy:.1f}" width="{pw:.1f}" height="{height}" rx="5" fill="{fill}" stroke="{stroke}" stroke-width="1"/>'
+            f'<rect x="{cx:.1f}" y="{cy:.1f}" width="{pw:.1f}" height="{height}" rx="6" fill="{fill}" stroke="{stroke}" stroke-width="1"/>'
             f'<text x="{cx + pw / 2:.1f}" y="{cy + height * 0.68:.1f}" text-anchor="middle" class="mono" fill="{text_color}" font-size="{font_size}">{esc(label)}</text>'
         )
         cx += pw + gap_x

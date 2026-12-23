@@ -1,13 +1,16 @@
 import os
 from svg_theme import (
+    BG_ELEV,
+    BG_HOVER,
     BG_INNER,
-    BG_PANEL,
     BORDER_SUBTLE,
     GOLD,
     GOLD_DIM,
     GOLD_LIGHT,
     GREEN,
     GREEN_BG,
+    TEAL,
+    TEAL_LIGHT,
     TEXT_MUTED,
     TEXT_PRIMARY,
     TEXT_SECONDARY,
@@ -62,6 +65,10 @@ COMMITS = [
 
 
 def build_about_svg() -> str:
+    extra_styles = """
+    @keyframes nodeGlow{0%,100%{opacity:1}50%{opacity:.45}}
+    """.strip()
+
     pills_svg, _ = render_pills(
         HIGHLIGHTS,
         x_start=32,
@@ -69,7 +76,7 @@ def build_about_svg() -> str:
         max_x=928,
         font_size=10.2,
         height=23,
-        fill=BG_PANEL,
+        fill=BG_HOVER,
         stroke=BORDER_SUBTLE,
         text_color=TEXT_PRIMARY,
     )
@@ -77,14 +84,26 @@ def build_about_svg() -> str:
     commit_rows = []
     for idx, (sha, branch, msg, tag) in enumerate(COMMITS):
         cy = 188 + idx * 29
+        delay = round(idx * 0.45, 2)
+        node_fill = TEAL_LIGHT if idx == 0 else GOLD
+        tag_color = TEAL_LIGHT if idx == 0 else GOLD_LIGHT
         branch_tspan = (
             f'<tspan fill="{GOLD}" font-weight="700">{esc(branch)} </tspan>' if branch else ""
         )
+        ping_svg = (
+            f'<g transform="translate(56.5, {cy + 4.5})">'
+            f'<circle cx="0" cy="0" r="4.5" fill="{TEAL_LIGHT}" class="ping-ring"/>'
+            f'</g>\n  '
+            if idx == 0
+            else ""
+        )
         commit_rows.append(
-            f'<rect x="52" y="{cy}" width="9" height="9" rx="2" fill="{GOLD}"/>\n'
-            f'  <text x="72" y="{cy + 8.5}" class="mono" fill="{TEXT_MUTED}" font-size="11.5">'
+            f'{ping_svg}'
+            f'<rect x="52" y="{cy}" width="9" height="9" rx="2.2" fill="{node_fill}" '
+            f'style="animation:nodeGlow 2.8s ease-in-out infinite {delay}s"/>\n'
+            f'  <text x="72" y="{cy + 8.5}" class="mono" fill="{TEXT_MUTED}" font-size="11.3">'
             f'{esc(sha)} {branch_tspan}<tspan fill="{TEXT_PRIMARY}">{esc(msg)}</tspan></text>\n'
-            f'  <text x="908" y="{cy + 8.5}" text-anchor="end" class="mono" fill="{GOLD_LIGHT}" font-size="10.2">{esc(tag)}</text>'
+            f'  <text x="908" y="{cy + 8.5}" text-anchor="end" class="mono" fill="{tag_color}" font-size="10.2">{esc(tag)}</text>'
         )
 
     body = f"""  {top_header("00", "whoami --engineering-log", "AVAILABLE FOR SELECT PROJECTS", GREEN, GREEN_BG)}
@@ -94,15 +113,16 @@ def build_about_svg() -> str:
 
   {pills_svg}
 
-  <!-- Git Log Panel -->
-  <rect x="32" y="150" width="896" height="156" rx="10" fill="{BG_PANEL}" stroke="{BORDER_SUBTLE}" stroke-width="1"/>
-  <rect x="48" y="164" width="8" height="8" rx="1.5" fill="{GOLD}" class="blink"/>
+  <!-- Elevated Git Log Panel -->
+  <rect x="32" y="150" width="896" height="156" rx="12" fill="{BG_ELEV}" stroke="{BORDER_SUBTLE}" stroke-width="1"/>
+  <rect x="48" y="164" width="8" height="8" rx="1.5" fill="{TEAL_LIGHT}" class="blink"/>
   <text x="64" y="172" class="mono" fill="{TEXT_PRIMARY}" font-size="11.5" font-weight="700">about</text>
   <text x="112" y="172" class="mono" fill="{TEXT_MUTED}" font-size="11">git log --graph --oneline -n 4</text>
-  <rect x="832" y="160" width="76" height="18" rx="4" fill="{BG_INNER}" stroke="{GOLD_DIM}" stroke-width="0.8"/>
-  <text x="870" y="172.5" text-anchor="middle" class="mono" fill="{GOLD}" font-size="9.5">ISMAILIA, EG</text>
+  <rect x="826" y="160" width="82" height="18" rx="9" fill="{BG_INNER}" stroke="{TEAL}" stroke-opacity="0.7" stroke-width="0.9"/>
+  <text x="867" y="172.5" text-anchor="middle" class="mono" fill="{GOLD_LIGHT}" font-size="9.3">ISMAILIA, EG</text>
 
-  <line x1="56.5" y1="192" x2="56.5" y2="279" stroke="{GOLD_DIM}" stroke-width="2"/>
+  <line x1="56.5" y1="192" x2="56.5" y2="279" stroke="{TEAL}" stroke-width="1.5" stroke-opacity="0.45"/>
+  <line x1="56.5" y1="192" x2="56.5" y2="279" stroke="{GOLD}" stroke-width="1.5" class="dash-flow"/>
   {chr(10) + "  ".join(commit_rows)}"""
 
     return wrap_svg_card(
@@ -110,6 +130,11 @@ def build_about_svg() -> str:
         height=322,
         aria_label="Ibrahim Dawood — Engineering Overview and Git Log",
         body=body,
+        extra_styles=extra_styles,
+        glow_cx="86%",
+        glow_cy="14%",
+        teal_cx="12%",
+        teal_cy="84%",
     )
 
 

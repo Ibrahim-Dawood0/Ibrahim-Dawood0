@@ -10,10 +10,10 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-E2B46E?style=for-the-badge&logo=vercel&logoColor=0B0D11)](https://ibrahim-nasser.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ibrahim_Dawood-12141A?style=for-the-badge&logo=linkedin&logoColor=E2B46E)](https://linkedin.com/in/ibrahim-Nasser-mobile)
-[![GitHub](https://img.shields.io/badge/GitHub-Ibrahim--Dawood0-12141A?style=for-the-badge&logo=github&logoColor=F4F1EA)](https://github.com/Ibrahim-Dawood0)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-12141A?style=for-the-badge&logo=gmail&logoColor=E2B46E)](mailto:12baraka34@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-DDA15E?style=for-the-badge&logo=vercel&logoColor=090D10)](https://ibrahim-nasser.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ibrahim_Dawood-10171D?style=for-the-badge&logo=linkedin&logoColor=DDA15E)](https://linkedin.com/in/ibrahim-Nasser-mobile)
+[![GitHub](https://img.shields.io/badge/GitHub-Ibrahim--Dawood0-10171D?style=for-the-badge&logo=github&logoColor=F3F5F6)](https://github.com/Ibrahim-Dawood0)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-10171D?style=for-the-badge&logo=gmail&logoColor=46A1B3)](mailto:12baraka34@gmail.com)
 
 <br/>
 
@@ -90,6 +90,6 @@
 
 <br/>
 
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Ibrahim-Dawood0.Ibrahim-Dawood0&left_color=%230D0F15&right_color=%23E2B46E)
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Ibrahim-Dawood0.Ibrahim-Dawood0&left_color=%2310171D&right_color=%23DDA15E)
 
 </div>
