@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="434" viewBox="0 0 960 434" role="img" aria-label="Pinned GitHub Repositories and Activity">
+<defs>
+  <style>
+.serif{font-family:Georgia,"Playfair Display","Times New Roman",serif;}
+    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+    .mono,.px{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;}
+    @keyframes pulseDot{0%,100%{opacity:1}50%{opacity:.35}}
+    .blink{animation:pulseDot 2.2s ease-in-out infinite}
+@keyframes termBar{0%{opacity:.18}15%,85%{opacity:1}100%{opacity:.18}}
+  </style>
+  <clipPath id="clip-projgrid">
+    <rect x="1" y="1" width="958" height="432" rx="14" ry="14"/>
+  </clipPath>
+  <pattern id="grid-projgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="0.8" fill="#272B3B" opacity="0.52"/>
+  </pattern>
+  <linearGradient id="borderGrad-projgrid" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#E2B46E" stop-opacity="0.72"/>
+    <stop offset="35%" stop-color="#232734" stop-opacity="0.95"/>
+    <stop offset="100%" stop-color="#8C6A35" stop-opacity="0.45"/>
+  </linearGradient>
+  <radialGradient id="glow-projgrid" cx="14%" cy="16%" r="58%">
+    <stop offset="0%" stop-color="#E2B46E" stop-opacity="0.11"/>
+    <stop offset="100%" stop-color="#0D0F15" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="goldBar-projgrid" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#F5D79E"/>
+    <stop offset="50%" stop-color="#E2B46E"/>
+    <stop offset="100%" stop-color="#8C6A35"/>
+  </linearGradient>
+
+</defs>
+
+<g clip-path="url(#clip-projgrid)">
+  <rect x="1" y="1" width="958" height="432" fill="#0D0F15"/>
+  <rect x="1" y="1" width="958" height="432" fill="url(#grid-projgrid)"/>
+  <rect x="1" y="1" width="958" height="432" fill="url(#glow-projgrid)"/>
+  <rect x="1.5" y="24" width="3.5" height="386" rx="1.75" fill="url(#goldBar-projgrid)"/>
+  <path d="M 16 14 L 28 14 M 16 14 L 16 26" stroke="#E2B46E" stroke-width="1.2" opacity="0.55" fill="none"/>
+  <path d="M 944 420 L 932 420 M 944 420 L 944 408" stroke="#E2B46E" stroke-width="1.2" opacity="0.55" fill="none"/>
+  <rect x="32" y="22" width="39" height="22" rx="5" fill="#1C170D" stroke="#8C6A35" stroke-width="1"/>
+  <text x="51.5" y="37" text-anchor="middle" class="mono" fill="#E2B46E" font-size="11.5" font-weight="700">01*</text>
+  <text x="83" y="37" class="mono" fill="#737887" font-size="11.5">$ gh repo list --pinned</text>
+  <rect x="786.0" y="21" width="142.0" height="24" rx="12" fill="#1E170B" stroke="#E2B46E" stroke-width="1"/>
+  <circle cx="800.0" cy="33" r="3.4" fill="#E2B46E" class="blink"/>
+  <text x="811.0" y="36.5" class="mono" fill="#E2B46E" font-size="10" font-weight="700">LIVE PINNED REPOS</text>
+  <rect x="32" y="64" width="440" height="108" rx="9" fill="#12151E" stroke="#232734" stroke-width="1"/>
+  <text x="50" y="92" class="mono" fill="#E2B46E" font-size="12.2" font-weight="700">Noorak</text>
+  <rect x="346" y="79" width="54" height="17" rx="4" fill="#171B26" stroke="#232734" stroke-width="0.9"/>
+  <text x="373" y="90.5" text-anchor="middle" class="mono" fill="#737887" font-size="9.5">Public</text>
+  <rect x="414" y="84" width="7" height="7" rx="1" fill="#5C3A11"/>
+  <rect x="424" y="84" width="7" height="7" rx="1" fill="#8C6A35"/>
+  <rect x="434" y="84" width="7" height="7" rx="1" fill="#E2B46E"/>
+  <rect x="444" y="84" width="7" height="7" rx="1" fill="#F5D79E"/>
+  <text x="50" y="118" class="sans" fill="#B4B8C5" font-size="11.8">نُورَك (نورك) — تطبيق إسلامي شامل بلا نت وبلا إعلانات…</text>
+  <circle cx="54" cy="148" r="4.5" fill="#00B4AB"/>
+  <text x="66" y="152" class="mono" fill="#F4F1EA" font-size="11.2">Dart</text>
+  <path d="M408 143l1.5 3.1 3.4.5-2.5 2.4.6 3.4-3-1.6-3 1.6.6-3.4-2.5-2.4 3.4-.5z" fill="#E2B46E"/>
+  <text x="416" y="152" class="mono" fill="#737887" font-size="10.8">2</text>
+  <circle cx="442" cy="144.5" r="1.4" fill="none" stroke="#737887" stroke-width="1.2"/>
+  <circle cx="447" cy="144.5" r="1.4" fill="none" stroke="#737887" stroke-width="1.2"/>
+  <circle cx="444.5" cy="151.5" r="1.4" fill="none" stroke="#737887" stroke-width="1.2"/>
+  <path d="M442 146v1.5c0 1.2 2.5 1.2 2.5 2.5m2.5-4v1.5c0 1.2-2.5 1.2-2.5 2.5" fill="none" stroke="#737887" stroke-width="1.1"/>
+  <text x="452" y="152" class="mono" fill="#737887" font-size="10.8">0</text>
+  <rect x="488" y="64" width="440" height="108" rx="9" fill="#12151E" stroke="#232734" stroke-width="1"/>
+  <text x="506" y="92" class="mono" fill="#E2B46E" font-size="12.2" font-weight="700">Noorak-Website</text>
+  <rect x="802" y="79" width="54" height="17" rx="4" fill="#171B26" stroke="#232734" stroke-width="0.9"/>
+  <text x="829" y="90.5" text-anchor="middle" class="mono" fill="#737887" font-size="9.5">Public</text>
+  <rect x="870" y="84" width="7" height="7" rx="1" fill="#5C3A11"/>
+  <rect x="880" y="84" width="7" height="7" rx="1" fill="#8C6A35"/>
+  <rect x="890" y="84" width="7" height="7" rx="1" fill="#E2B46E"/>
+  <rect x="900" y="84" width="7" height="7" rx="1" fill="#F5D79E"/>
+  <text x="506" y="118" class="sans" fill="#B4B8C5" font-size="11.8">نُورَك (نورك) — تطبيق إسلامي شامل بلا نت وبلا إعلانات…</text>
+  <circle cx="510" cy="148" r="4.5" fill="#3178c6"/>
+  <text x="522" y="152" class="mono" fill="#F4F1EA" font-size="11.2">TypeScript</text>
+  <path d="M864 143l1.5 3.1 3.4.5-2.5 2.4.6 3.4-3-1.6-3 1.6.6-3.4-2.5-2.4 3.4-.5z" fill="#E2B46E"/>
+  <text x="872" y="152" class="mono" fill="#737887" font-size="10.8">3</text>
+  <circle cx="898" cy="144.5" r="1.4" fill="none" stroke="#737887" stroke-width="1.2"/>
+  <circle cx="903" cy="144.5" r="1.4" fill="none" stroke="#737887" stroke-width="1.2"/>
+  <circle cx="900.5" cy="151.5" r="1.4" fill="none" stroke="#737887" stroke-width="1.2"/>
+  <path d="M898 146v1.5c0 1.2 2.5 1.2 2.5 2.5m2.5-4v1.5c0 1.2-2.5 1.2-2.5 2.5" fill="none" stroke="#737887" stroke-width="1.1"/>
+  <text x="908" y="152" class="mono" fill="#737887" font-size="10.8">0</text>
+  <rect x="32" y="184" width="440" height="108" rx="9" fill="#12151E" stroke="#232734" stroke-width="1"/>
+  <text x="50" y="212" class="mono" fill="#E2B46E" font-size="12.2" font-weight="700">donation_management_system</text>
+  <rect x="346" y="199" width="54" height="17" rx="4" fill="#171B26" stroke="#232734" stroke-width="0.9"/>
+  <text x="373" y="210.5" text-anchor="middle" class="mono" fill="#737887" font-size="9.5">Public</text>
+  <rect x="414" y="204" width="7" height="7" rx="1" fill="#5C3A11"/>
+  <rect x="424" y="204" width="7" height="7" rx="1" fill="#8C6A35"/>
+  <rect x="434" y="204" width="7" height="7" rx="1" fill="#E2B46E"/>
+  <rect x="444" y="204" width="7" height="7" rx="1" fill="#F5D79E"/>
+  <text x="50" y="238" class="sans" fill="#B4B8C5" font-size="11.8">Clean Architecture · Production Software</text>
+  <circle cx="54" cy="268" r="4.5" fill="#00B4AB"/>
+  <text x="66" y="272" class="mono" fill="#F4F1EA" font-size="11.2">Dart</text>
+  <path d="M408 263l1.5 3.1 3.4.5-2.5 2.4.6 3.4-3-1.6-3 1.6.6-3.4-2.5-2.4 3.4-.5z" fill="#E2B46E"/>
+  <text x="416" y="272" class="mono" fill="#737887" font-size="10.8">0</text>
+  <circle cx="442" cy="264.5" r="1.4" fill="none" stroke="#737887" stroke-width="1.2"/>
+  <circle cx="447" cy="264.5" r="1.4" fill="none" stroke="#737887" stroke-width="1.2"/>
+  <circle cx="444.5" cy="271.5" r="1.4" fill="none" stroke="#737887" stroke-width="1.2"/>
+  <path d="M442 266v1.5c0 1.2 2.5 1.2 2.5 2.5m2.5-4v1.5c0 1.2-2.5 1.2-2.5 2.5" fill="none" stroke="#737887" stroke-width="1.1"/>
+  <text x="452" y="272" class="mono" fill="#737887" font-size="10.8">0</text>
+  <rect x="488" y="184" width="440" height="108" rx="9" fill="#12151E" stroke="#232734" stroke-width="1"/>
+  <text x="506" y="212" class="mono" fill="#E2B46E" font-size="12.2" font-weight="700">donation_management_system_mobile</text>
+  <rect x="802" y="199" width="54" height="17" rx="4" fill="#171B26" stroke="#232734" stroke-width="0.9"/>
+  <text x="829" y="210.5" text-anchor="middle" class="mono" fill="#737887" font-size="9.5">Public</text>
+  <rect x="870" y="204" width="7" height="7" rx="1" fill="#5C3A11"/>
+  <rect x="880" y="204" width="7" height="7" rx="1" fill="#8C6A35"/>
+  <rect x="890" y="204" width="7" height="7" rx="1" fill="#E2B46E"/>
+  <rect x="900" y="204" width="7" height="7" rx="1" fill="#F5D79E"/>
+  <text x="506" y="238" class="sans" fill="#B4B8C5" font-size="11.8">Clean Architecture · Production Software</text>
+  <circle cx="510" cy="268" r="4.5" fill="#00B4AB"/>
+  <text x="522" y="272" class="mono" fill="#F4F1EA" font-size="11.2">Dart</text>
+  <path d="M864 263l1.5 3.1 3.4.5-2.5 2.4.6 3.4-3-1.6-3 1.6.6-3.4-2.5-2.4 3.4-.5z" fill="#E2B46E"/>
+  <text x="872" y="272" class="mono" fill="#737887" font-size="10.8">0</text>
+  <circle cx="898" cy="264.5" r="1.4" fill="none" stroke="#737887" stroke-width="1.2"/>
+  <circle cx="903" cy="264.5" r="1.4" fill="none" stroke="#737887" stroke-width="1.2"/>
+  <circle cx="900.5" cy="271.5" r="1.4" fill="none" stroke="#737887" stroke-width="1.2"/>
+  <path d="M898 266v1.5c0 1.2 2.5 1.2 2.5 2.5m2.5-4v1.5c0 1.2-2.5 1.2-2.5 2.5" fill="none" stroke="#737887" stroke-width="1.1"/>
+  <text x="908" y="272" class="mono" fill="#737887" font-size="10.8">0</text>
+
+  <rect x="32" y="308" width="896" height="90" rx="9" fill="#12151E" stroke="#232734" stroke-width="1"/>
+  <text x="50" y="332" class="mono" fill="#E2B46E" font-size="12.5" font-weight="700">$ <tspan fill="#F4F1EA">git push origin main</tspan></text>
+  <text x="50" y="353" class="mono" fill="#737887" font-size="11.5">Writing objects: 100% (1147/1147), done.</text>
+  <rect x="50" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.0s"/>
+  <rect x="67" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.04s"/>
+  <rect x="84" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.08s"/>
+  <rect x="101" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.12s"/>
+  <rect x="118" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.16s"/>
+  <rect x="135" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.2s"/>
+  <rect x="152" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.24s"/>
+  <rect x="169" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.28s"/>
+  <rect x="186" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.32s"/>
+  <rect x="203" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.36s"/>
+  <rect x="220" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.4s"/>
+  <rect x="237" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.44s"/>
+  <rect x="254" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.48s"/>
+  <rect x="271" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.52s"/>
+  <rect x="288" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.56s"/>
+  <rect x="305" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.6s"/>
+  <rect x="322" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.64s"/>
+  <rect x="339" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.68s"/>
+  <rect x="356" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.72s"/>
+  <rect x="373" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.76s"/>
+  <rect x="390" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.8s"/>
+  <rect x="407" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.84s"/>
+  <rect x="424" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.88s"/>
+  <rect x="441" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.92s"/>
+  <rect x="458" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 0.96s"/>
+  <rect x="475" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.0s"/>
+  <rect x="492" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.04s"/>
+  <rect x="509" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.08s"/>
+  <rect x="526" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.12s"/>
+  <rect x="543" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.16s"/>
+  <rect x="560" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.2s"/>
+  <rect x="577" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.24s"/>
+  <rect x="594" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.28s"/>
+  <rect x="611" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.32s"/>
+  <rect x="628" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.36s"/>
+  <rect x="645" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.4s"/>
+  <rect x="662" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.44s"/>
+  <rect x="679" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.48s"/>
+  <rect x="696" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.52s"/>
+  <rect x="713" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.56s"/>
+  <rect x="730" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.6s"/>
+  <rect x="747" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.64s"/>
+  <rect x="764" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.68s"/>
+  <rect x="781" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.72s"/>
+  <rect x="798" y="368" width="12" height="12" rx="2" fill="#E2B46E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.76s"/>
+  <rect x="815" y="368" width="12" height="12" rx="2" fill="#F5D79E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.8s"/>
+  <rect x="832" y="368" width="12" height="12" rx="2" fill="#F5D79E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.84s"/>
+  <rect x="849" y="368" width="12" height="12" rx="2" fill="#F5D79E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.88s"/>
+  <rect x="866" y="368" width="12" height="12" rx="2" fill="#F5D79E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.92s"/>
+  <rect x="883" y="368" width="12" height="12" rx="2" fill="#F5D79E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 1.96s"/>
+  <rect x="900" y="368" width="12" height="12" rx="2" fill="#F5D79E" style="opacity:.18;animation:termBar 3.6s ease-in-out infinite 2.0s"/>
+  <text x="914" y="421" text-anchor="end" class="mono" fill="#737887" font-size="9.5">Updated 2026-12-23 20:38 UTC</text>
+</g>
+
+<rect x="1" y="1" width="958" height="432" rx="14" ry="14" fill="none" stroke="url(#borderGrad-projgrid)" stroke-width="1.2"/>
+</svg>

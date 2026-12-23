@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="414" viewBox="0 0 960 414" role="img" aria-label="Core Technical Stack — Mobile, Desktop, Web, Backend and CI/CD">
+<defs>
+  <style>
+.serif{font-family:Georgia,"Playfair Display","Times New Roman",serif;}
+    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+    .mono,.px{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;}
+    @keyframes pulseDot{0%,100%{opacity:1}50%{opacity:.35}}
+    .blink{animation:pulseDot 2.2s ease-in-out infinite}
+
+  </style>
+  <clipPath id="clip-stack">
+    <rect x="1" y="1" width="958" height="412" rx="14" ry="14"/>
+  </clipPath>
+  <pattern id="grid-stack" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="0.8" fill="#272B3B" opacity="0.52"/>
+  </pattern>
+  <linearGradient id="borderGrad-stack" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#E2B46E" stop-opacity="0.72"/>
+    <stop offset="35%" stop-color="#232734" stop-opacity="0.95"/>
+    <stop offset="100%" stop-color="#8C6A35" stop-opacity="0.45"/>
+  </linearGradient>
+  <radialGradient id="glow-stack" cx="50%" cy="12%" r="58%">
+    <stop offset="0%" stop-color="#E2B46E" stop-opacity="0.11"/>
+    <stop offset="100%" stop-color="#0D0F15" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="goldBar-stack" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#F5D79E"/>
+    <stop offset="50%" stop-color="#E2B46E"/>
+    <stop offset="100%" stop-color="#8C6A35"/>
+  </linearGradient>
+
+</defs>
+
+<g clip-path="url(#clip-stack)">
+  <rect x="1" y="1" width="958" height="412" fill="#0D0F15"/>
+  <rect x="1" y="1" width="958" height="412" fill="url(#grid-stack)"/>
+  <rect x="1" y="1" width="958" height="412" fill="url(#glow-stack)"/>
+  <rect x="1.5" y="24" width="3.5" height="366" rx="1.75" fill="url(#goldBar-stack)"/>
+  <path d="M 16 14 L 28 14 M 16 14 L 16 26" stroke="#E2B46E" stroke-width="1.2" opacity="0.55" fill="none"/>
+  <path d="M 944 400 L 932 400 M 944 400 L 944 388" stroke="#E2B46E" stroke-width="1.2" opacity="0.55" fill="none"/>
+  <rect x="32" y="24" width="34" height="22" rx="5" fill="#1C170D" stroke="#8C6A35" stroke-width="1"/>
+  <text x="49.0" y="39" text-anchor="middle" class="mono" fill="#E2B46E" font-size="11.5" font-weight="700">02</text>
+  <text x="78" y="39" class="mono" fill="#737887" font-size="11.5">$ cat stack.config.json --all</text>
+  <rect x="734.1" y="23" width="193.9" height="24" rx="12" fill="#1E170B" stroke="#E2B46E" stroke-width="1"/>
+  <circle cx="748.1" cy="35" r="3.4" fill="#E2B46E" class="blink"/>
+  <text x="759.1" y="38.5" class="mono" fill="#E2B46E" font-size="10" font-weight="700">FULL-STACK · OFFLINE-FIRST</text>
+  
+<rect x="32" y="66" width="440" height="158" rx="10" fill="#12151E" stroke="#232734" stroke-width="1"/>
+  <circle cx="50" cy="88" r="3" fill="#E2B46E"/>
+  <text x="60" y="92" class="mono" fill="#F5D79E" font-size="10.8" font-weight="700" letter-spacing="0.8">01 · MOBILE &amp; DESKTOP</text>
+  <text x="456" y="92" text-anchor="end" class="mono" fill="#737887" font-size="9.5">Flutter · Offline-First</text>
+  <line x1="48" y1="103" x2="456" y2="103" stroke="#232734" stroke-width="1"/>
+  <rect x="48.0" y="114.0" width="150.3" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="123.2" y="130.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Flutter (Mobile &amp; POS)</text>
+  <rect x="204.8" y="114.0" width="107.2" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="258.4" y="130.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Dart &amp; Isolates</text>
+  <rect x="318.5" y="114.0" width="88.8" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="362.9" y="130.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">BLoC / Cubit</text>
+  <rect x="48.0" y="145.0" width="119.5" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="107.8" y="161.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Clean Arch &amp; MVVM</text>
+  <rect x="174.0" y="145.0" width="45.8" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="196.9" y="161.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">GetIt</text>
+  <rect x="226.3" y="145.0" width="33.5" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="243.1" y="161.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Dio</text>
+  <rect x="266.3" y="145.0" width="88.8" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="310.7" y="161.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Drift + FTS5</text>
+  <rect x="361.6" y="145.0" width="39.6" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="381.4" y="161.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Hive</text>
+  <rect x="48.0" y="176.0" width="76.5" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="86.2" y="192.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Material 3</text>
+  <rect x="131.0" y="176.0" width="70.3" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="166.2" y="192.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">RTL / LTR</text>  <rect x="488" y="66" width="440" height="158" rx="10" fill="#12151E" stroke="#232734" stroke-width="1"/>
+  <circle cx="506" cy="88" r="3" fill="#E2B46E"/>
+  <text x="516" y="92" class="mono" fill="#F5D79E" font-size="10.8" font-weight="700" letter-spacing="0.8">02 · FRONTEND WEB</text>
+  <text x="912" y="92" text-anchor="end" class="mono" fill="#737887" font-size="9.5">Modern Web UI</text>
+  <line x1="504" y1="103" x2="912" y2="103" stroke="#232734" stroke-width="1"/>
+  <rect x="504.0" y="114.0" width="58.0" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="533.0" y="130.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Next.js</text>
+  <rect x="568.5" y="114.0" width="76.5" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="606.8" y="130.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">TypeScript</text>
+  <rect x="651.5" y="114.0" width="88.8" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="695.9" y="130.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Tailwind CSS</text>
+  <rect x="746.8" y="114.0" width="125.7" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="809.6" y="130.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Responsive Layouts</text>
+  <rect x="504.0" y="145.0" width="138.0" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="573.0" y="161.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Dark / Light Theming</text>
+  <rect x="648.5" y="145.0" width="119.5" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="708.2" y="161.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">RTL / LTR Support</text>  <rect x="32" y="238" width="440" height="158" rx="10" fill="#12151E" stroke="#232734" stroke-width="1"/>
+  <circle cx="50" cy="260" r="3" fill="#E2B46E"/>
+  <text x="60" y="264" class="mono" fill="#F5D79E" font-size="10.8" font-weight="700" letter-spacing="0.8">03 · BACKEND &amp; DATABASES</text>
+  <text x="456" y="264" text-anchor="end" class="mono" fill="#737887" font-size="9.5">APIs · Real-Time · SQL</text>
+  <line x1="48" y1="275" x2="456" y2="275" stroke="#232734" stroke-width="1"/>
+  <rect x="48.0" y="286.0" width="119.5" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="107.8" y="302.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">ASP.NET Core (C#)</text>
+  <rect x="174.0" y="286.0" width="51.9" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="199.9" y="302.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">NestJS</text>
+  <rect x="232.4" y="286.0" width="70.3" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="267.6" y="302.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">REST APIs</text>
+  <rect x="309.2" y="286.0" width="58.0" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="338.2" y="302.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">SignalR</text>
+  <rect x="48.0" y="317.0" width="107.2" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="101.6" y="333.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">JWT Auth &amp; RBAC</text>
+  <rect x="161.7" y="317.0" width="76.5" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="199.9" y="333.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">PostgreSQL</text>
+  <rect x="244.7" y="317.0" width="76.5" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="282.9" y="333.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">SQL Server</text>
+  <rect x="327.7" y="317.0" width="64.2" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="359.8" y="333.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Supabase</text>
+  <rect x="48.0" y="348.0" width="70.3" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="83.2" y="364.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">C++ &amp; DSA</text>  <rect x="488" y="238" width="440" height="158" rx="10" fill="#12151E" stroke="#232734" stroke-width="1"/>
+  <circle cx="506" cy="260" r="3" fill="#E2B46E"/>
+  <text x="516" y="264" class="mono" fill="#F5D79E" font-size="10.8" font-weight="700" letter-spacing="0.8">04 · TESTING &amp; CI/CD</text>
+  <text x="912" y="264" text-anchor="end" class="mono" fill="#737887" font-size="9.5">Quality &amp; Delivery</text>
+  <line x1="504" y1="275" x2="912" y2="275" stroke="#232734" stroke-width="1"/>
+  <rect x="504.0" y="286.0" width="150.3" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="579.1" y="302.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">GitHub Actions (CI/CD)</text>
+  <rect x="660.8" y="286.0" width="150.3" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="735.9" y="302.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">AAB &amp; Split-ABI Builds</text>
+  <rect x="504.0" y="317.0" width="144.2" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="576.1" y="333.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Unit &amp; Widget Testing</text>
+  <rect x="654.7" y="317.0" width="125.7" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="717.6" y="333.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Git &amp; Code Reviews</text>
+  <rect x="786.9" y="317.0" width="58.0" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="815.9" y="333.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Postman</text>
+  <rect x="851.4" y="317.0" width="45.8" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="874.3" y="333.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Figma</text>
+  <rect x="504.0" y="348.0" width="101.1" height="24" rx="5" fill="#0D0F15" stroke="#232734" stroke-width="1"/><text x="554.5" y="364.3" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="10.0">Technical Docs</text>
+</g>
+
+<rect x="1" y="1" width="958" height="412" rx="14" ry="14" fill="none" stroke="url(#borderGrad-stack)" stroke-width="1.2"/>
+</svg>

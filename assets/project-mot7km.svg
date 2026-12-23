@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="296" viewBox="0 0 960 296" role="img" aria-label="Mot7km — F&amp;B SaaS &amp; POS Platform">
+<defs>
+  <style>
+.serif{font-family:Georgia,"Playfair Display","Times New Roman",serif;}
+    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+    .mono,.px{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;}
+    @keyframes pulseDot{0%,100%{opacity:1}50%{opacity:.35}}
+    .blink{animation:pulseDot 2.2s ease-in-out infinite}
+
+  </style>
+  <clipPath id="clip-proj-01">
+    <rect x="1" y="1" width="958" height="294" rx="14" ry="14"/>
+  </clipPath>
+  <pattern id="grid-proj-01" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="0.8" fill="#272B3B" opacity="0.52"/>
+  </pattern>
+  <linearGradient id="borderGrad-proj-01" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#E2B46E" stop-opacity="0.72"/>
+    <stop offset="35%" stop-color="#232734" stop-opacity="0.95"/>
+    <stop offset="100%" stop-color="#8C6A35" stop-opacity="0.45"/>
+  </linearGradient>
+  <radialGradient id="glow-proj-01" cx="14%" cy="16%" r="58%">
+    <stop offset="0%" stop-color="#E2B46E" stop-opacity="0.11"/>
+    <stop offset="100%" stop-color="#0D0F15" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="goldBar-proj-01" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#F5D79E"/>
+    <stop offset="50%" stop-color="#E2B46E"/>
+    <stop offset="100%" stop-color="#8C6A35"/>
+  </linearGradient>
+
+</defs>
+
+<g clip-path="url(#clip-proj-01)">
+  <rect x="1" y="1" width="958" height="294" fill="#0D0F15"/>
+  <rect x="1" y="1" width="958" height="294" fill="url(#grid-proj-01)"/>
+  <rect x="1" y="1" width="958" height="294" fill="url(#glow-proj-01)"/>
+  <rect x="1.5" y="24" width="3.5" height="248" rx="1.75" fill="url(#goldBar-proj-01)"/>
+  <path d="M 16 14 L 28 14 M 16 14 L 16 26" stroke="#E2B46E" stroke-width="1.2" opacity="0.55" fill="none"/>
+  <path d="M 944 282 L 932 282 M 944 282 L 944 270" stroke="#E2B46E" stroke-width="1.2" opacity="0.55" fill="none"/>
+  <rect x="32" y="22" width="34" height="22" rx="5" fill="#1C170D" stroke="#8C6A35" stroke-width="1"/>
+  <text x="49.0" y="37" text-anchor="middle" class="mono" fill="#E2B46E" font-size="11.5" font-weight="700">01</text>
+  <text x="78" y="37" class="mono" fill="#737887" font-size="11.5">$ mot7km --saas --pos</text>
+  <rect x="777.1" y="21" width="150.8" height="24" rx="12" fill="#0A1F18" stroke="#34D399" stroke-width="1"/>
+  <circle cx="791.1" cy="33" r="3.4" fill="#34D399" class="blink"/>
+  <text x="802.1" y="36.5" class="mono" fill="#34D399" font-size="10" font-weight="700">ACTIVE · PRODUCTION</text>
+
+  <!-- Left Content -->
+  <text x="32" y="82" class="sans" fill="#F4F1EA" font-size="20" font-weight="700">Mot7km — F&amp;B SaaS &amp; POS Platform</text>
+  <text x="32" y="104" class="mono" fill="#E2B46E" font-size="11.8" font-weight="600">Co-Founder &amp; Flutter Developer</text>
+  <text x="32" y="129" class="sans" fill="#B4B8C5" font-size="12.0">Restaurant &amp; cafe platform uniting owner dashboards, QR menus &amp; live branch ops.</text>
+
+  <line x1="32" y1="145" x2="596" y2="145" stroke="#232734" stroke-width="1"/>
+
+  
+<polygon points="36,163 40,167 36,171 32,167" fill="#E2B46E"/>
+  <text x="50" y="171" class="sans" fill="#B4B8C5" font-size="11.8">Offline-ready Flutter Desktop POS &amp; mobile ops apps with RTL/LTR &amp; Material 3.</text>  <polygon points="36,192 40,196 36,200 32,196" fill="#E2B46E"/>
+  <text x="50" y="200" class="sans" fill="#B4B8C5" font-size="11.8">ASP.NET Core &amp; NestJS APIs with JWT/Refresh auth, 4-role RBAC &amp; SignalR sync.</text>
+  <rect x="32.0" y="224.0" width="56.2" height="22" rx="5" fill="#12151E" stroke="#232734" stroke-width="1"/><text x="60.1" y="239.0" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.8">Flutter</text>
+  <rect x="94.2" y="224.0" width="80.3" height="22" rx="5" fill="#12151E" stroke="#232734" stroke-width="1"/><text x="134.3" y="239.0" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.8">Desktop POS</text>
+  <rect x="180.5" y="224.0" width="86.3" height="22" rx="5" fill="#12151E" stroke="#232734" stroke-width="1"/><text x="223.7" y="239.0" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.8">ASP.NET Core</text>
+  <rect x="272.8" y="224.0" width="50.2" height="22" rx="5" fill="#12151E" stroke="#232734" stroke-width="1"/><text x="297.9" y="239.0" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.8">NestJS</text>
+  <rect x="329.0" y="224.0" width="56.2" height="22" rx="5" fill="#12151E" stroke="#232734" stroke-width="1"/><text x="357.1" y="239.0" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.8">SignalR</text>
+  <rect x="391.2" y="224.0" width="56.2" height="22" rx="5" fill="#12151E" stroke="#232734" stroke-width="1"/><text x="419.3" y="239.0" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.8">Next.js</text>
+  <rect x="453.4" y="224.0" width="74.3" height="22" rx="5" fill="#12151E" stroke="#232734" stroke-width="1"/><text x="490.5" y="239.0" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.8">PostgreSQL</text>
+
+  <!-- Right Telemetry Panel -->
+  <rect x="616" y="64" width="312" height="210" rx="10" fill="#12151E" stroke="#232734" stroke-width="1"/>
+  <circle cx="632" cy="82" r="3" fill="#E2B46E"/>
+  <text x="642" y="86" class="mono" fill="#F5D79E" font-size="10.2" font-weight="700" letter-spacing="0.9">SYSTEM ARCHITECTURE</text>
+
+  
+<rect x="632" y="100" width="88" height="56" rx="7" fill="#0D0F15" stroke="#232734" stroke-width="1"/>
+  <text x="676.0" y="124" text-anchor="middle" class="mono" fill="#E2B46E" font-size="13" font-weight="700">POS + QR</text>
+  <text x="676.0" y="143" text-anchor="middle" class="sans" fill="#737887" font-size="9.5">Cross-Platform</text>  <rect x="728" y="100" width="88" height="56" rx="7" fill="#0D0F15" stroke="#232734" stroke-width="1"/>
+  <text x="772.0" y="124" text-anchor="middle" class="mono" fill="#E2B46E" font-size="13" font-weight="700">4 Roles</text>
+  <text x="772.0" y="143" text-anchor="middle" class="sans" fill="#737887" font-size="9.5">RBAC Auth</text>  <rect x="824" y="100" width="88" height="56" rx="7" fill="#0D0F15" stroke="#232734" stroke-width="1"/>
+  <text x="868.0" y="124" text-anchor="middle" class="mono" fill="#E2B46E" font-size="13" font-weight="700">Real-Time</text>
+  <text x="868.0" y="143" text-anchor="middle" class="sans" fill="#737887" font-size="9.5">SignalR Sync</text>
+  
+<rect x="632" y="176" width="84" height="32" rx="6" fill="#171B26" stroke="#8C6A35" stroke-width="0.9"/>
+  <text x="674.0" y="195.5" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.0">Desktop POS</text>  <line x1="718" y1="192" x2="726" y2="192" stroke="#E2B46E" stroke-width="1.2"/>
+  <polygon points="726,189 729,192 726,195" fill="#E2B46E"/>  <rect x="730" y="176" width="84" height="32" rx="6" fill="#171B26" stroke="#8C6A35" stroke-width="0.9"/>
+  <text x="772.0" y="195.5" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.0">.NET + NestJS</text>  <line x1="816" y1="192" x2="824" y2="192" stroke="#E2B46E" stroke-width="1.2"/>
+  <polygon points="824,189 827,192 824,195" fill="#E2B46E"/>  <rect x="828" y="176" width="84" height="32" rx="6" fill="#171B26" stroke="#8C6A35" stroke-width="0.9"/>
+  <text x="870.0" y="195.5" text-anchor="middle" class="mono" fill="#F4F1EA" font-size="9.0">QR Menu</text>
+
+  <line x1="632" y1="228" x2="912" y2="228" stroke="#232734" stroke-width="1"/>
+  <text x="632" y="252" class="mono" fill="#737887" font-size="10.2">PRODUCTION GRADE</text>
+  <text x="912" y="252" text-anchor="end" class="mono" fill="#E2B46E" font-size="10.2" font-weight="600">mot7km.store &#8599;</text>
+</g>
+
+<rect x="1" y="1" width="958" height="294" rx="14" ry="14" fill="none" stroke="url(#borderGrad-proj-01)" stroke-width="1.2"/>
+</svg>
