@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="46" viewBox="0 0 960 46" role="img" aria-label="02 CORE STACK">
+<defs>
+  <style>
+    .mono{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;}
+    .serif{font-family:"Fraunces",Georgia,"Times New Roman",serif;}
+    @keyframes ruleScan{0%{transform:translateX(-80px);opacity:0}25%,75%{opacity:.9}100%{transform:translateX(473.1px);opacity:0}}
+    @keyframes dotBeat{0%,100%{opacity:1}50%{opacity:.35}}
+    .blink{animation:dotBeat 2.4s ease-in-out infinite}
+  </style>
+  <clipPath id="sclip-sec-02"><rect x="1" y="1" width="958" height="44" rx="12"/></clipPath>
+  <clipPath id="lclip-sec-02"><rect x="229.9" y="21" width="473.1" height="4"/></clipPath>
+  <linearGradient id="sborder-sec-02" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#2A6F7D" stop-opacity="0.7"/>
+    <stop offset="50%" stop-color="#DDA15E" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#2A6F7D" stop-opacity="0.7"/>
+  </linearGradient>
+  <linearGradient id="ruleGrad-sec-02" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#DDA15E" stop-opacity="0.7"/>
+    <stop offset="55%" stop-color="#46A1B3" stop-opacity="0.45"/>
+    <stop offset="100%" stop-color="#46A1B3" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<g clip-path="url(#sclip-sec-02)">
+  <rect x="1" y="1" width="958" height="44" rx="12" fill="#10171D"/>
+  <rect x="20" y="11" width="84" height="24" rx="12" fill="#0B1116" stroke="#8F6534" stroke-width="1"/>
+  <circle cx="34" cy="23" r="2.8" fill="#46A1B3" class="blink"/>
+  <text x="68" y="26.5" text-anchor="middle" class="mono" fill="#E9B97E" font-size="10.2" font-weight="700">SEC · 02</text>
+  <text x="122" y="28" class="serif" fill="#F3F5F6" font-size="15.5" font-weight="700" letter-spacing="1.2">CORE STACK</text>
+  <line x1="229.9" y1="23" x2="703.0" y2="23" stroke="url(#ruleGrad-sec-02)" stroke-width="1.2"/>
+  <g clip-path="url(#lclip-sec-02)">
+    <rect x="229.9" y="22" width="76" height="2" fill="#E9B97E" style="animation:ruleScan 4.8s ease-in-out infinite"/>
+  </g>
+  <text x="940" y="26.5" text-anchor="end" class="mono" fill="#98A8B3" font-size="10">Architecture &amp; Engineering Matrix</text>
+</g>
+<rect x="1" y="1" width="958" height="44" rx="12" fill="none" stroke="url(#sborder-sec-02)" stroke-width="1"/>
+</svg>

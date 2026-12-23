@@ -5,40 +5,137 @@ import shutil
 import subprocess
 import urllib.request
 
-# === Portfolio Identity: Obsidian Studio + Champagne Gold + Petrol Teal ===
-# Calibrated directly to portfolio-next (`src/app/globals.css`, `BrandLogo.tsx`, `AuroraBackground.tsx`)
+# === Portfolio Identity Presets ===
+# Default "obsidian_studio" matches portfolio-next (`globals.css`, `BrandLogo.tsx`, `AuroraBackground.tsx`)
 WIDTH = 960
 
-BG_CARD = "#090D10"       # --bg (Obsidian Studio Canvas)
-BG_ELEV = "#10171D"       # --bg-elev (Elevated Card Surface)
-BG_PANEL = "#10171D"      # Alias for elevated panels
-BG_HOVER = "#152129"      # --bg-elev-hover (Active / Nested Surface)
-BG_INNER = "#0B1116"      # Deep capsule / BrandLogo fill
-BG_DEEP = "#070B0E"       # Visual stage backdrop
-BG_TAB = "#121A21"        # Folder-tab fill
+THEME_PRESETS = {
+    "obsidian_studio": {
+        "bg_card": "#090D10",
+        "bg_elev": "#10171D",
+        "bg_hover": "#152129",
+        "bg_inner": "#0B1116",
+        "bg_deep": "#070B0E",
+        "bg_tab": "#121A21",
+        "border_subtle": "#1E2830",
+        "border_strong": "#2C3A45",
+        "gold": "#DDA15E",
+        "gold_light": "#E9B97E",
+        "gold_dim": "#8F6534",
+        "gold_dark": "#4A341B",
+        "teal": "#2A6F7D",
+        "teal_light": "#46A1B3",
+        "teal_dark": "#163840",
+        "text_primary": "#F3F5F6",
+        "text_secondary": "#98A8B3",
+        "text_muted": "#64748B",
+        "green": "#34D399",
+        "green_bg": "#081C18",
+        "amber_bg": "#1A140C",
+        "teal_bg": "#0B1D22",
+        "empty_cell": "#111920",
+    },
+    "midnight_carbon": {
+        "bg_card": "#0B0D12",
+        "bg_elev": "#12161F",
+        "bg_hover": "#181E2A",
+        "bg_inner": "#0D1017",
+        "bg_deep": "#080A0E",
+        "bg_tab": "#141924",
+        "border_subtle": "#232938",
+        "border_strong": "#313A4D",
+        "gold": "#E2B46E",
+        "gold_light": "#F5D79E",
+        "gold_dim": "#8C6A35",
+        "gold_dark": "#4F3A1A",
+        "teal": "#3B8296",
+        "teal_light": "#5AB0C7",
+        "teal_dark": "#1A3F4A",
+        "text_primary": "#F4F1EA",
+        "text_secondary": "#A5AEBC",
+        "text_muted": "#6F7785",
+        "green": "#34D399",
+        "green_bg": "#0A1F18",
+        "amber_bg": "#1E170B",
+        "teal_bg": "#0D2026",
+        "empty_cell": "#151A24",
+    },
+    "petrol_abyss": {
+        "bg_card": "#061116",
+        "bg_elev": "#0B1C24",
+        "bg_hover": "#112833",
+        "bg_inner": "#08161C",
+        "bg_deep": "#040C10",
+        "bg_tab": "#0E222B",
+        "border_subtle": "#1A333F",
+        "border_strong": "#264757",
+        "gold": "#E4AC66",
+        "gold_light": "#F2C88E",
+        "gold_dim": "#8E6838",
+        "gold_dark": "#4B361B",
+        "teal": "#2E8A99",
+        "teal_light": "#56B9C9",
+        "teal_dark": "#14434B",
+        "text_primary": "#F1F6F8",
+        "text_secondary": "#96B3BE",
+        "text_muted": "#5E7C87",
+        "green": "#34D399",
+        "green_bg": "#07201B",
+        "amber_bg": "#1B150C",
+        "teal_bg": "#0A232B",
+        "empty_cell": "#0E2028",
+    },
+}
 
-BORDER_SUBTLE = "#1E2830" # Hairline border over #090D10 / #10171D
-BORDER_STRONG = "#2C3A45"
 
-GOLD = "#DDA15E"          # --accent (Champagne Gold)
-GOLD_LIGHT = "#E9B97E"    # --accent-light
-GOLD_DIM = "#8F6534"
-GOLD_DARK = "#4A341B"
+def resolve_theme() -> dict[str, str]:
+    preset_name = os.getenv("PROFILE_THEME", "obsidian_studio").strip()
+    theme = dict(THEME_PRESETS.get(preset_name, THEME_PRESETS["obsidian_studio"]))
+    raw_overrides = os.getenv("PROFILE_THEME_OVERRIDES", "").strip()
+    if raw_overrides:
+        try:
+            overrides = json.loads(raw_overrides)
+            if isinstance(overrides, dict):
+                for k, v in overrides.items():
+                    if k in theme and isinstance(v, str) and v.strip():
+                        theme[k] = v.strip()
+        except json.JSONDecodeError:
+            pass
+    return theme
 
-TEAL = "#2A6F7D"          # --accent-secondary (Petrol Teal)
-TEAL_LIGHT = "#46A1B3"    # Bright Petrol Teal (BrandLogo core)
-TEAL_DARK = "#163840"
 
-TEXT_PRIMARY = "#F3F5F6"  # --fg (Ivory)
-TEXT_SECONDARY = "#98A8B3" # --fg-muted
-TEXT_MUTED = "#64748B"    # --fg-faint
+ACTIVE_THEME = resolve_theme()
 
-GREEN = "#34D399"
-GREEN_BG = "#081C18"
-AMBER = "#DDA15E"
-AMBER_BG = "#1A140C"
-TEAL_BG = "#0B1D22"
-EMPTY_CELL = "#111920"
+BG_CARD = ACTIVE_THEME["bg_card"]
+BG_ELEV = ACTIVE_THEME["bg_elev"]
+BG_PANEL = ACTIVE_THEME["bg_elev"]
+BG_HOVER = ACTIVE_THEME["bg_hover"]
+BG_INNER = ACTIVE_THEME["bg_inner"]
+BG_DEEP = ACTIVE_THEME["bg_deep"]
+BG_TAB = ACTIVE_THEME["bg_tab"]
+
+BORDER_SUBTLE = ACTIVE_THEME["border_subtle"]
+BORDER_STRONG = ACTIVE_THEME["border_strong"]
+
+GOLD = ACTIVE_THEME["gold"]
+GOLD_LIGHT = ACTIVE_THEME["gold_light"]
+GOLD_DIM = ACTIVE_THEME["gold_dim"]
+GOLD_DARK = ACTIVE_THEME["gold_dark"]
+
+TEAL = ACTIVE_THEME["teal"]
+TEAL_LIGHT = ACTIVE_THEME["teal_light"]
+TEAL_DARK = ACTIVE_THEME["teal_dark"]
+
+TEXT_PRIMARY = ACTIVE_THEME["text_primary"]
+TEXT_SECONDARY = ACTIVE_THEME["text_secondary"]
+TEXT_MUTED = ACTIVE_THEME["text_muted"]
+
+GREEN = ACTIVE_THEME["green"]
+GREEN_BG = ACTIVE_THEME["green_bg"]
+AMBER = ACTIVE_THEME["gold"]
+AMBER_BG = ACTIVE_THEME["amber_bg"]
+TEAL_BG = ACTIVE_THEME["teal_bg"]
+EMPTY_CELL = ACTIVE_THEME["empty_cell"]
 
 FONT_DEFS = """
     .serif{font-family:"Fraunces",Georgia,"Times New Roman",serif;}
@@ -60,7 +157,6 @@ FONT_DEFS = """
     .spin-rev{animation:spinRev 48s linear infinite}
 """.strip()
 
-# Deterministic studio dust starfield coordinates (x_pct, y_pct, radius, is_gold, delay_s, dur_s)
 DUST_SPECKS = [
     (0.08, 0.22, 1.0, True, 0.0, 3.8),
     (0.18, 0.78, 0.85, False, 0.9, 4.4),

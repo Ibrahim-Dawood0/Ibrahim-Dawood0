@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="42" viewBox="0 0 216 42" role="img" aria-label="LIVE WEBSITE ↗ — noorak.vercel.app">
+<defs>
+  <style>
+    .mono{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;}
+    .sans{font-family:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+    @keyframes btnSweep{0%{transform:translateX(-80px) skewX(-14deg)}55%,100%{transform:translateX(296px) skewX(-14deg)}}
+    @keyframes btnPulse{0%,100%{opacity:1}50%{opacity:.35}}
+    .blink{animation:btnPulse 2.4s ease-in-out infinite}
+  </style>
+  <clipPath id="bclip-nrk-0"><rect x="1" y="1" width="214" height="40" rx="11"/></clipPath>
+  <linearGradient id="btnSheen-nrk-0" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<g clip-path="url(#bclip-nrk-0)">
+  <rect x="1" y="1" width="214" height="40" rx="11" fill="#DDA15E"/>
+  <rect x="0" y="0" width="60" height="42" fill="url(#btnSheen-nrk-0)" style="animation:btnSweep 4.6s cubic-bezier(.4,0,.2,1) infinite 0.9s"/>
+  <rect x="9" y="8.0" width="26" height="26" rx="7" fill="#090D10" stroke="#1E2830" stroke-opacity="0.25" stroke-width="1"/>
+  <circle cx="22" cy="21.0" r="6.2" fill="none" stroke="#E9B97E" stroke-width="1.35"/><ellipse cx="22" cy="21.0" rx="2.8" ry="6.2" fill="none" stroke="#E9B97E" stroke-width="1.15"/><line x1="15.8" y1="21.0" x2="28.2" y2="21.0" stroke="#E9B97E" stroke-width="1.15"/>
+  <text x="44" y="18.5" class="mono" fill="#090D10" font-size="9.6" font-weight="800" letter-spacing="0.6">LIVE WEBSITE ↗</text>
+  <text x="44" y="31.9" class="sans" fill="#0B1116" font-size="10.2" font-weight="700">noorak.vercel.app</text>
+  <circle cx="202" cy="21.0" r="2.6" fill="#2A6F7D" class="blink"/>
+</g>
+<rect x="1" y="1" width="214" height="40" rx="11" fill="none" stroke="#E9B97E" stroke-width="1.15"/>
+</svg>

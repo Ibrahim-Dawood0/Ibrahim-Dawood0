@@ -595,7 +595,7 @@
   <text x="752" y="380" class="mono" fill="#F3F5F6" font-size="18" font-weight="700">2 days</text>
   <text x="752" y="396" class="mono" fill="#46A1B3" font-size="10.8">current streak</text>
 
-  <text x="914" y="428" text-anchor="end" class="mono" fill="#64748B" font-size="9.5">Updated 2026-12-23 20:54 UTC</text>
+  <text x="914" y="428" text-anchor="end" class="mono" fill="#64748B" font-size="9.5">Updated 2026-12-23 21:05 UTC</text>
 </g>
 
 <rect x="1" y="1" width="958" height="440" rx="16" ry="16" fill="none" stroke="url(#borderGrad-stats)" stroke-width="1.25"/>
