@@ -205,7 +205,7 @@
   <rect x="866" y="368" width="12" height="12" rx="2" fill="#E9B97E" style="opacity:.32;animation:termBar 3.6s ease-in-out infinite 1.92s"/>
   <rect x="883" y="368" width="12" height="12" rx="2" fill="#E9B97E" style="opacity:.32;animation:termBar 3.6s ease-in-out infinite 1.96s"/>
   <rect x="900" y="368" width="12" height="12" rx="2" fill="#E9B97E" style="opacity:.32;animation:termBar 3.6s ease-in-out infinite 2.0s"/>
-  <text x="914" y="421" text-anchor="end" class="mono" fill="#64748B" font-size="9.5">Updated 2026-12-25 17:58 UTC</text>
+  <text x="914" y="421" text-anchor="end" class="mono" fill="#64748B" font-size="9.5">Updated 2026-12-26 03:28 UTC</text>
 </g>
 
 <rect x="1" y="1" width="958" height="432" rx="16" ry="16" fill="none" stroke="url(#borderGrad-projgrid)" stroke-width="1.25"/>
